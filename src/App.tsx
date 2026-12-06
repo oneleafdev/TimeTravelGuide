@@ -1,8 +1,10 @@
 import { useEffect, useRef } from 'react';
 import { ArrowUpRight, BookOpen, Sparkles } from 'lucide-react';
 import { Link, NavLink, Route, Routes, matchPath, useLocation } from 'react-router';
+import { CraftReader, CraftsDirectory } from './features/crafts/Guide';
+import { craftRoute, craftsPath, findCraft } from './features/crafts/model';
 import { Home, MissingPage } from './features/library/Home';
-import { poetryModule, siteTitle, wildernessModule } from './features/library/model';
+import { craftsModule, poetryModule, siteTitle, wildernessModule } from './features/library/model';
 import { Directory } from './features/poetry/Directory';
 import { Reader } from './features/poetry/Reader';
 import { featuredPoem, findPoem, verifiedPoems } from './features/poetry/model';
@@ -22,6 +24,8 @@ export function App() {
   const section = pathname === '/' ? new URLSearchParams(search).get('section') : null;
   const titles: Record<string, string> = { [poetryPath]: poetryModule.title, [wildernessPath]: wildernessModule.title };
   const viewTitle = pathname === '/' ? null : titles[pathname]
+    ?? (matchPath(craftsPath, pathname) ? craftsModule.title : undefined)
+    ?? findCraft(matchPath(craftRoute, pathname)?.params.craftId)?.title
     ?? findPoem(matchPath(readerPath, pathname)?.params.poemId)?.title
     ?? findTopic(matchPath(topicRoute, pathname)?.params.topicId)?.title
     ?? '页面未找到';
@@ -82,6 +86,8 @@ export function App() {
           <Route path={readerPath} element={<Reader memorized={memorized} onToggle={toggleMemorized} />} />
           <Route path={wildernessPath} element={<WildernessDirectory />} />
           <Route path={topicRoute} element={<WildernessReader />} />
+          <Route path={craftsPath} element={<CraftsDirectory />} />
+          <Route path={craftRoute} element={<CraftReader />} />
           <Route path="*" element={<MissingPage />} />
         </Routes>
       </main>

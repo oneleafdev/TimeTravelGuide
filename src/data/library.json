@@ -12,6 +12,12 @@
       "title": "野外生存指南",
       "volume": "第二卷",
       "status": "available"
+    },
+    {
+      "id": "crafts",
+      "title": "制作工坊",
+      "volume": "第三卷",
+      "status": "available"
     }
   ]
 }

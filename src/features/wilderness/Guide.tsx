@@ -1,5 +1,6 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, Compass, Droplets, Flame, Radio, Sun, Waves } from 'lucide-react';
 import { Link, useParams } from 'react-router';
+import { craftPath } from '../crafts/model';
 import { MissingPage } from '../library/Home';
 import { wildernessModule } from '../library/model';
 import { findTopic, topicPath, topics, wildernessPath } from './model';
@@ -67,6 +68,7 @@ export function WildernessReader() {
             <h2>别这样做</h2>
             <ul>{topic.avoid.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
+          {topic.id === 'island-salt' && <Link className="text-link" to={craftPath('salt')}>晒盐教程 <ArrowRight size={16} aria-hidden="true" /></Link>}
           <section className="note-block sources">
             <h2>参考资料</h2>
             <ul>{topic.sources.map(({ label, url }) => (

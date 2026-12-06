@@ -85,3 +85,19 @@ test('the wilderness volume has complete topics and authority links', async () =
     }
   }
 });
+
+test('the crafts volume has three complete and uniquely addressable tutorials', async () => {
+  const { default: crafts } = await import('../src/data/crafts.json', { with: { type: 'json' } });
+  assert.equal(library.modules.find(({ id }) => id === 'crafts')?.status, 'available');
+  assert.deepEqual(checkIds(crafts.topics), ['brewing', 'salt', 'glass']);
+  for (const topic of crafts.topics) {
+    assert.ok(topic.title.trim() && topic.priority.trim() && topic.materials.trim());
+    assert.ok(topic.steps.length >= 3 && topic.avoid.length >= 2 && topic.sources.length >= 2);
+    for (const step of topic.steps) assert.ok(step.title.trim() && step.body.trim());
+    assert.equal(new Set(topic.sources.map(({ url }) => url)).size, topic.sources.length);
+    for (const source of topic.sources) {
+      assert.ok(source.label.trim());
+      assert.equal(new URL(source.url).protocol, 'https:');
+    }
+  }
+});

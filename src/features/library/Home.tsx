@@ -1,9 +1,10 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Compass } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Compass, FlaskConical } from 'lucide-react';
 import { Link } from 'react-router';
 import { featuredPoem, verifiedPoems } from '../poetry/model';
 import { poemPath, poetryPath } from '../poetry/paths';
 import { topics, wildernessPath } from '../wilderness/model';
-import { modules, poetryModule, siteTitle, wildernessModule } from './model';
+import { craftsPath, tutorials } from '../crafts/model';
+import { craftsModule, modules, poetryModule, siteTitle, wildernessModule } from './model';
 
 export function Home() {
   return (
@@ -61,6 +62,17 @@ export function Home() {
                     </span>
                     <div>
                       <span className="volume-meta">{module.volume} · {topics.length} 篇</span>
+                      <h3>{module.title}</h3>
+                    </div>
+                  </Link>
+                ) : module.id === craftsModule.id && module.status === 'available' ? (
+                  <Link to={craftsPath} className="volume volume-crafts">
+                    <span className="volume-top">
+                      <FlaskConical size={29} aria-hidden="true" />
+                      <ArrowUpRight size={24} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <span className="volume-meta">{tutorials.length} 篇</span>
                       <h3>{module.title}</h3>
                     </div>
                   </Link>

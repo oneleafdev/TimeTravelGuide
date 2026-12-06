@@ -122,10 +122,10 @@ main:focus-visible, section[tabindex="-1"]:focus-visible { outline-offset: -3px;
 
 @media (hover: hover) {
   .button:hover { transform: translate(-1px, -2px); box-shadow: 4px 5px var(--ink); }
-  .poem-card:hover, .volume-poetry:hover, .volume-wilderness:hover { transform: translateY(-2px); box-shadow: 4px 6px var(--ink); }
+  .poem-card:hover, .volume-poetry:hover, .volume-wilderness:hover, .volume-crafts:hover { transform: translateY(-2px); box-shadow: 4px 6px var(--ink); }
   .hero-poem:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px var(--ink); }
 }
-.button:active, .hero-poem:active, .poem-card:active, .volume-poetry:active, .volume-wilderness:active {
+.button:active, .hero-poem:active, .poem-card:active, .volume-poetry:active, .volume-wilderness:active, .volume-crafts:active {
   transform: translate(2px, 2px);
   box-shadow: 1px 1px var(--ink);
 }
@@ -232,7 +232,7 @@ main:focus-visible, section[tabindex="-1"]:focus-visible { outline-offset: -3px;
   padding: clamp(20px, 4vw, 44px);
   border: var(--stroke);
 }
-.volume-poetry, .volume-wilderness { box-shadow: 3px 4px var(--ink); transition: transform 150ms ease, box-shadow 150ms ease; }
+.volume-poetry, .volume-wilderness, .volume-crafts { box-shadow: 3px 4px var(--ink); transition: transform 150ms ease, box-shadow 150ms ease; }
 .volume-poetry { background: var(--red); }
 .volume-wilderness { background: var(--yellow); }
 .volume-planned { background: var(--cream); }
@@ -492,3 +492,10 @@ main:focus-visible, section[tabindex="-1"]:focus-visible { outline-offset: -3px;
 .guide-cautions ul { padding-left: 1.2em; list-style: disc; line-height: 1.7; }
 .guide-cautions li + li { margin-top: 7px; }
 .wilderness .sources a { max-width: 100%; overflow-wrap: anywhere; }
+
+.volume-crafts { background: #b8caff; }
+[data-craft="brewing"] { background: #f7a9a0; }
+[data-craft="salt"] { background: var(--yellow); }
+[data-craft="glass"] { background: #b8dcd6; }
+.craft-materials { border-bottom: var(--stroke); padding-bottom: 20px; margin-bottom: 8px; }
+.craft-materials p { margin-top: 7px; }
