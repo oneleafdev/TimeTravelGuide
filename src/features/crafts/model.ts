@@ -6,6 +6,8 @@ export type CraftTutorial = {
   priority: string;
   materials: string;
   steps: readonly { title: string; body: string }[];
+  result: string;
+  notes?: string;
   avoid: readonly string[];
   sources: readonly { label: string; url: string }[];
 };

@@ -487,6 +487,9 @@ main:focus-visible, section[tabindex="-1"]:focus-visible { outline-offset: -3px;
 .guide-heading h1 { margin-top: 12px; }
 .guide-heading p { margin-top: 15px; max-width: 42em; font-weight: 760; font-size: clamp(16px, 2.1vw, 22px); line-height: 1.55; }
 .guide-body { margin-top: 24px; align-items: start; }
+.guide-steps ol { list-style: decimal; padding-inline-start: 1.6em; }
+.guide-steps li { padding-inline-start: .28em; }
+.guide-steps li::marker { font-weight: 850; color: var(--blue); }
 .guide-steps li + li { margin-top: 20px; padding-top: 20px; border-top: 1px solid #bcb39f; }
 .guide-cautions { background: #fff1c0; }
 .guide-cautions ul { padding-left: 1.2em; list-style: disc; line-height: 1.7; }
@@ -499,3 +502,5 @@ main:focus-visible, section[tabindex="-1"]:focus-visible { outline-offset: -3px;
 [data-craft="glass"] { background: #b8dcd6; }
 .craft-materials { border-bottom: var(--stroke); padding-bottom: 20px; margin-bottom: 8px; }
 .craft-materials p { margin-top: 7px; }
+.guide-result { border-top: var(--stroke); margin-top: 24px; padding-top: 16px; }
+.guide-result p { margin-top: 7px; }

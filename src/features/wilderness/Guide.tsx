@@ -57,11 +57,13 @@ export function WildernessReader() {
       </header>
       <div className="reader-grid guide-body">
         <section className="poem-notes note-block guide-steps" aria-label="做法">
+          <div className="craft-materials"><h2>手边要有什么</h2><p>{topic.materials}</p></div>
           <ol>
             {topic.steps.map(({ title, body }) => (
               <li key={title}><h2>{title}</h2><p>{body}</p></li>
             ))}
           </ol>
+          <div className="guide-result"><h2>能做到什么</h2><p>{topic.result}</p></div>
         </section>
         <div className="poem-notes">
           <section className="note-block guide-cautions">
@@ -69,6 +71,7 @@ export function WildernessReader() {
             <ul>{topic.avoid.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           {topic.id === 'island-salt' && <Link className="text-link" to={craftPath('salt')}>晒盐教程 <ArrowRight size={16} aria-hidden="true" /></Link>}
+          {topic.notes && <section className="note-block"><h2>工艺来历</h2><p>{topic.notes}</p></section>}
           <section className="note-block sources">
             <h2>参考资料</h2>
             <ul>{topic.sources.map(({ label, url }) => (

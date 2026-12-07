@@ -50,16 +50,18 @@ export function CraftReader() {
       </header>
       <div className="reader-grid guide-body">
         <section className="poem-notes note-block guide-steps" aria-label="做法">
-          <div className="craft-materials"><h2>材料与工具</h2><p>{craft.materials}</p></div>
+          <div className="craft-materials"><h2>手边要有什么</h2><p>{craft.materials}</p></div>
           <ol>{craft.steps.map(({ title, body }) => (
             <li key={title}><h2>{title}</h2><p>{body}</p></li>
           ))}</ol>
+          <div className="guide-result"><h2>能做到什么</h2><p>{craft.result}</p></div>
         </section>
         <aside className="poem-notes">
           <section className="note-block guide-cautions">
             <h2>注意事项</h2>
             <ul>{craft.avoid.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
+          {craft.notes && <section className="note-block"><h2>工艺来历</h2><p>{craft.notes}</p></section>}
           <section className="note-block sources">
             <h2>参考资料</h2>
             <ul>{craft.sources.map(({ label, url }) => (

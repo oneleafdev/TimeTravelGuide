@@ -73,6 +73,10 @@ test('the wilderness volume has complete topics and authority links', async () =
   for (const id of ['desert-water', 'island-salt', 'water-treatment', 'campfire']) assert.ok(ids.includes(id));
   for (const topic of wilderness.topics) {
     assert.ok(topic.title.trim() && topic.priority.trim());
+    assert.ok(topic.materials.trim() && topic.result.trim());
+    for (const { title, body } of topic.steps) {
+      assert.ok([...title].length <= 24 && [...body].length <= 125, title);
+    }
     assert.ok(topic.steps.length >= 2 && topic.avoid.length > 0);
     for (const { title, body } of topic.steps) assert.ok(title.trim() && body.trim());
     assert.ok(topic.sources.length > 0);
@@ -92,6 +96,10 @@ test('the crafts volume has three complete and uniquely addressable tutorials', 
   assert.deepEqual(checkIds(crafts.topics), ['brewing', 'salt', 'glass']);
   for (const topic of crafts.topics) {
     assert.ok(topic.title.trim() && topic.priority.trim() && topic.materials.trim());
+    assert.ok(topic.materials.trim() && topic.result.trim());
+    for (const { title, body } of topic.steps) {
+      assert.ok([...title].length <= 24 && [...body].length <= 125, title);
+    }
     assert.ok(topic.steps.length >= 3 && topic.avoid.length >= 2 && topic.sources.length >= 2);
     for (const step of topic.steps) assert.ok(step.title.trim() && step.body.trim());
     assert.equal(new Set(topic.sources.map(({ url }) => url)).size, topic.sources.length);
