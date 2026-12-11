@@ -19,7 +19,13 @@ export type Poem = {
   author: string;
   form: string;
   lines: readonly string[];
+  pinyin: {
+    title: string;
+    lines: readonly string[];
+  };
   scene: string;
+  background: string;
+  allusions?: readonly { quote: string; source: Source; note: string }[];
   meaning: string;
   memoryCue: string;
   sources: readonly Source[];

@@ -38,7 +38,75 @@
         "呼儿将出换美酒，",
         "与尔同销万古愁。"
       ],
+      "pinyin": {
+        "title": "qiāng jìn jiǔ",
+        "lines": [
+          "jūn bù jiàn huáng hé zhī shuǐ tiān shàng lái",
+          "bēn liú dào hǎi bù fù huí",
+          "jūn bù jiàn gāo táng míng jìng bēi bái fà",
+          "zhāo rú qīng sī mù chéng xuě",
+          "rén shēng dé yì xū jìn huān",
+          "mò shǐ jīn zūn kōng duì yuè",
+          "tiān shēng wǒ cái bì yǒu yòng",
+          "qiān jīn sàn jìn huán fù lái",
+          "pēng yáng zǎi niú qiě wéi lè",
+          "huì xū yī yǐn sān bǎi bēi",
+          "cén fū zǐ",
+          "dān qiū shēng",
+          "qiāng jìn jiǔ",
+          "bēi mò tíng",
+          "yǔ jūn gē yī qǔ",
+          "qǐng jūn wèi wǒ qīng ěr tīng",
+          "zhōng gǔ zhuàn yù bù zú guì",
+          "dàn yuàn cháng zuì bù fù xǐng",
+          "gǔ lái shèng xián jiē jì mò",
+          "wéi yǒu yǐn zhě liú qí míng",
+          "chén wáng xī shí yàn píng lè",
+          "dǒu jiǔ shí qiān zì huān xuè",
+          "zhǔ rén hé wèi yán shǎo qián",
+          "jìng xū gū qǔ duì jūn zhuó",
+          "wǔ huā mǎ",
+          "qiān jīn qiú",
+          "hū ér jiāng chū huàn měi jiǔ",
+          "yǔ ěr tóng xiāo wàn gǔ chóu"
+        ]
+      },
       "scene": "酒宴上献诗，文比中试探对方是不是穿越者。",
+      "background": "诗中是一场朋友间的酒宴。李白点名劝酒的「岑夫子」「丹丘生」，通常认为是他的朋友岑勋和元丹丘。他在另一首诗里也写过：岑勋遇见元丹丘，两人登山饮宴，作诗邀他同饮。至于《将进酒》何时写成，一说是开元年间与元丹丘在嵩山相聚时，一说是天宝年间李白离开长安之后，确切年份和地点都没有定论。",
+      "allusions": [
+        {
+          "quote": "陈王昔时宴平乐，斗酒十千",
+          "source": {
+            "label": "曹植《名都篇》",
+            "url": "https://zh.wikisource.org/zh-hans/名都篇"
+          },
+          "note": "写「归来宴平乐，美酒斗十千」。陈王就是曹植。李白把曹植的诗句写进劝酒歌，也可以读作他借曹植的才华与失意来写自己。《名都篇》里的宴饮是诗中场景，不等于曹植亲赴酒宴的史实。"
+        },
+        {
+          "quote": "烹羊宰牛且为乐",
+          "source": {
+            "label": "曹植《箜篌引》",
+            "url": "https://zh.wikisource.org/zh-hans/箜篌引_(曹植)"
+          },
+          "note": "有「中厨办丰膳，烹羊宰肥牛」。王琦注这里就引了这两句。李白把宴席备菜的旧句改成了劝友尽兴的话。"
+        },
+        {
+          "quote": "会须一饮三百杯",
+          "source": {
+            "label": "《世说新语》刘孝标注",
+            "url": "https://zh.wikisource.org/zh-hans/世說新語_(四部叢刊本)/卷上之下"
+          },
+          "note": "引《郑玄别传》说，袁绍给郑玄送行，宾客轮番敬酒，郑玄从早到晚喝了三百多杯。王琦拿这个故事来注这句；在诗里，「三百杯」也有夸张劝酒的作用。"
+        },
+        {
+          "quote": "千金裘",
+          "source": {
+            "label": "《史记·孟尝君列传》",
+            "url": "https://zh.wikisource.org/zh-hans/史記三家註/卷075"
+          },
+          "note": "记载孟尝君有一件值千金的白狐裘。王琦引它说明何谓名贵的裘衣。这里用来写好衣也舍得换酒，未必特指孟尝君的故事。"
+        }
+      ],
       "meaning": "黄河奔流不回，人的青丝也会变白。诗人一边为年华流逝感叹，一边坚信才有其用。酒席上话说得豪迈，从宰牛烹羊说到拿好马、皮裘换酒；末尾的「万古愁」点出，纵饮也消不尽心中的郁结。",
       "memoryCue": "先记黄河和白发两次「君不见」，接着是劝友举杯、借陈王说古、拿马和裘换酒。题中「将」读 qiāng，是请、愿的意思。",
       "sources": [
@@ -49,6 +117,18 @@
         {
           "label": "敦煌异本《惜樽空》",
           "url": "https://zh.wikisource.org/zh-hans/惜樽空"
+        },
+        {
+          "label": "李白《酬岑勋见寻就元丹丘对酒相待以诗见招》",
+          "url": "https://zh.wikisource.org/zh-hans/詶岑勳見尋就元丹丘對酒相待以詩見招"
+        },
+        {
+          "label": "香港教育局《将进酒》：创作背景与人物注释",
+          "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/chi_chapter/P024_201704.pdf#page=2"
+        },
+        {
+          "label": "王琦《李太白集注》卷三：《将进酒》",
+          "url": "https://zh.wikisource.org/zh-hans/李太白集注_(四庫全書本)/卷03"
         }
       ],
       "novelUses": [
@@ -100,13 +180,57 @@
         "不见五陵豪杰墓，",
         "无花无酒锄作田。"
       ],
+      "pinyin": {
+        "title": "táo huā ān gē",
+        "lines": [
+          "táo huā wù lǐ táo huā ān",
+          "táo huā ān lǐ táo huā xiān",
+          "táo huā xiān rén zhòng táo shù",
+          "yòu zhāi táo huā huàn jiǔ qián",
+          "jiǔ xǐng zhǐ zài huā qián zuò",
+          "jiǔ zuì hái lái huā xià mián",
+          "bàn zuì bàn xǐng rì fù rì",
+          "huā luò huā kāi nián fù nián",
+          "dàn yuàn lǎo sǐ huā jiǔ jiān",
+          "bù yuàn jū gōng chē mǎ qián",
+          "chē chén mǎ zú guì zhě qù",
+          "jiǔ zhǎn huā zhī pín zhě yuán",
+          "ruò jiāng fù guì bǐ pín jiàn",
+          "yī zài píng dì yī zài tiān",
+          "ruò jiāng pín jiàn bǐ chē mǎ",
+          "tā dé qū chí wǒ dé xián",
+          "bié rén xiào wǒ tè fēng diān",
+          "wǒ xiào tā rén kàn bù chuān",
+          "bù jiàn wǔ líng háo jié mù",
+          "wú huā wú jiǔ chú zuò tián"
+        ]
+      },
       "scene": "有人把它唱成一曲，也有人听见贵妃吟过这首诗的传闻。",
+      "background": "弘治十二年（1499），唐寅在会试中卷入科场案，仕途受挫。后来他在苏州桃花坞营建别业，自称「桃花庵主人」。有传本题作弘治乙丑（1505）三月；故宫研究把别业建成系在正德二年（1507），两者不必看成同一件事。诗里的「桃花仙人」是唐寅笔下的自己：宁愿在花前饮酒，也不愿在权贵车马前鞠躬。",
+      "allusions": [
+        {
+          "quote": "五陵豪杰墓",
+          "source": {
+            "label": "班固《西都赋》",
+            "url": "https://zh.wikisource.org/zh-hans/西都賦"
+          },
+          "note": "写汉都长安北面有五陵，又写朝廷把各地豪杰迁到陵邑。唐寅借「五陵豪杰」指昔日显贵：当年再有声势，坟头也成了耕地。"
+        }
+      ],
       "meaning": "开头的桃花仙人是诗人的自况，种树换酒、醉卧花下。后半把奔走于权贵门前和清闲度日放在一起，最后借豪杰旧墓也变作耕田，反问世人何必看重一时富贵。",
       "memoryCue": "开头靠「桃花」接句，中间靠「酒醒／酒醉」和「花酒／车马」两组对照，结尾看笑人、被笑和旧墓成田。",
       "sources": [
         {
           "label": "《桃花庵歌》版本一；第二句「里」一作「下」",
           "url": "https://zh.wikisource.org/zh-hans/桃花庵歌"
+        },
+        {
+          "label": "故宫博物院：唐寅生平与桃花庵别业",
+          "url": "https://www.dpm.org.cn/journal/247002.html"
+        },
+        {
+          "label": "苏州市地方志办公室：桃花坞与唐寅故居",
+          "url": "https://dfzb.suzhou.gov.cn/dfzb/xfz/201603/a0e913a48def4043bf3dec3005399286.shtml"
         }
       ],
       "novelUses": [
@@ -162,13 +286,61 @@
         "何时眼前突兀见此屋，",
         "吾庐独破受冻死亦足！"
       ],
+      "pinyin": {
+        "title": "máo wū wéi qiū fēng suǒ pò gē",
+        "lines": [
+          "bā yuè qiū gāo fēng nù háo",
+          "juǎn wǒ wū shàng sān chóng máo",
+          "máo fēi dù jiāng sǎ jiāng jiāo",
+          "gāo zhě guà juàn cháng lín shāo",
+          "xià zhě piāo zhuǎn chén táng ào",
+          "nán cūn qún tóng qī wǒ lǎo wú lì",
+          "rěn néng duì miàn wéi dào zéi",
+          "gōng rán bào máo rù zhú qù",
+          "chún jiāo kǒu zào hū bù dé",
+          "guī lái yǐ zhàng zì tàn xī",
+          "é qǐng fēng dìng yún mò sè",
+          "qiū tiān mò mò xiàng hūn hēi",
+          "bù qīn duō nián lěng sì tiě",
+          "jiāo ér è wò tà lǐ liè",
+          "chuáng tóu wū lòu wú gān chù",
+          "yǔ jiǎo rú má wèi duàn jué",
+          "zì jīng sàng luàn shǎo shuì mián",
+          "cháng yè zhān shī hé yóu chè",
+          "ān dé guǎng shà qiān wàn jiān",
+          "dà bì tiān xià hán shì jù huān yán",
+          "fēng yǔ bù dòng ān rú shān",
+          "wū hū",
+          "hé shí yǎn qián tū wù xiàn cǐ wū",
+          "wú lú dú pò shòu dòng sǐ yì zú"
+        ]
+      },
       "scene": "有人用「安得广厦」谈治国，有人靠它辨出另一位穿越者。",
+      "background": "唐肃宗上元二年（761）八月，安史之乱还没有结束，杜甫一家住在成都浣花溪边的草堂。秋风掀走屋顶的茅草，孩子们抱走了一部分，晚上又下起大雨，破屋漏水，一家人难以入睡。杜甫从自家的窘境想到：受冻漏雨的不只自己，能有一处遮风挡雨的住处也不该只是自己的愿望。",
+      "allusions": [
+        {
+          "quote": "安得广厦千万间，大庇天下寒士",
+          "source": {
+            "label": "《列子·力命》",
+            "url": "https://ctext.org/liezi/li-ming/zh"
+          },
+          "note": "说北宫子虽住简陋的房子，却自在得仿佛有大屋遮蔽。仇兆鳌注引这处「广厦」；杜甫想的却是一座座实实在在能挡风雨的屋子，愿贫寒的人都住得进去。"
+        }
+      ],
       "meaning": "秋风卷走屋顶的茅草，白日呼喊无果，入夜又遇漏雨，诗人和孩子无法安睡。他没有止于抱怨自家境遇，反而希望天下贫寒的人都有坚固的屋子，哪怕自己仍受冻也甘愿。",
       "memoryCue": "跟着四个转折背：风卷茅草、群童抱走、长夜漏雨、由自家茅屋想到天下寒士。",
       "sources": [
         {
           "label": "《全唐诗》卷二一九所录；「沈塘坳」有「堂」异文",
           "url": "https://zh.wikisource.org/zh-hans/茅屋為秋風所破歌"
+        },
+        {
+          "label": "统编初中语文八年级下册：作年与草堂所在",
+          "url": "https://v3.ykt.cbern.com.cn/65/document/030cc3fde02044ef992260b739792925/pdf.pdf#page=132"
+        },
+        {
+          "label": "仇兆鳌《杜诗详注》：茅屋歌旧注",
+          "url": "https://www.shidianguji.com/book/SK2231/chapter/1l9f2d35pqj3i"
         }
       ],
       "novelUses": [
@@ -236,13 +408,73 @@
         "不知乘月几人归，",
         "落月摇情满江树。"
       ],
+      "pinyin": {
+        "title": "chūn jiāng huā yuè yè",
+        "lines": [
+          "chūn jiāng cháo shuǐ lián hǎi píng",
+          "hǎi shàng míng yuè gòng cháo shēng",
+          "yàn yàn suí bō qiān wàn lǐ",
+          "hé chù chūn jiāng wú yuè míng",
+          "jiāng liú wǎn zhuǎn rào fāng diàn",
+          "yuè zhào huā lín jiē sì xiàn",
+          "kōng lǐ liú shuāng bù jué fēi",
+          "tīng shàng bái shā kàn bù jiàn",
+          "jiāng tiān yī sè wú xiān chén",
+          "jiǎo jiǎo kōng zhōng gū yuè lún",
+          "jiāng pàn hé rén chū jiàn yuè",
+          "jiāng yuè hé nián chū zhào rén",
+          "rén shēng dài dài wú qióng yǐ",
+          "jiāng yuè nián nián wàng xiāng sì",
+          "bù zhī jiāng yuè dài hé rén",
+          "dàn jiàn cháng jiāng sòng liú shuǐ",
+          "bái yún yī piàn qù yōu yōu",
+          "qīng fēng pǔ shàng bù shèng chóu",
+          "shuí jiā jīn yè piān zhōu zǐ",
+          "hé chù xiāng sī míng yuè lóu",
+          "kě lián lóu shàng yuè pái huái",
+          "yīng zhào lí rén zhuāng jìng tái",
+          "yù hù lián zhōng juǎn bù qù",
+          "dǎo yī zhēn shàng fú huán lái",
+          "cǐ shí xiāng wàng bù xiāng wén",
+          "yuàn zhú yuè huá liú zhào jūn",
+          "hóng yàn cháng fēi guāng bù dù",
+          "yú lóng qián yuè shuǐ chéng wén",
+          "zuó yè xián tán mèng luò huā",
+          "kě lián chūn bàn bù huán jiā",
+          "jiāng shuǐ liú chūn qù yù jìn",
+          "jiāng tán luò yuè fù xī xié",
+          "xié yuè chén chén cáng hǎi wù",
+          "jié shí xiāo xiāng wú xiàn lù",
+          "bù zhī chéng yuè jǐ rén guī",
+          "luò yuè yáo qíng mǎn jiāng shù"
+        ]
+      },
       "scene": "穿越者吟出春江之月，读者比在场的人先认出它的来历。",
+      "background": "《春江花月夜》本是乐府曲名，《乐府诗集》引《晋书·乐志》，把这支曲子追溯到南朝陈后主。唐代张若虚沿用旧题，先写江潮与明月，再从月光写到远行的人和盼归的人。现存材料没有留下这首诗的确切写作年月，也不能确定它写的是哪一处江岸。",
+      "allusions": [
+        {
+          "quote": "青枫浦上不胜愁",
+          "source": {
+            "label": "《楚辞·招魂》",
+            "url": "https://zh.wikisource.org/zh-hans/招魂"
+          },
+          "note": "写江边有枫树，远望千里而伤春。张若虚这句可以和它对读：江枫、远望和离愁又连在了一起；不必把青枫浦认成某个确定的渡口。"
+        }
+      ],
       "meaning": "春潮与明月一同升起，月色把江、天、花林连成一片。诗人由这轮月亮追问人和时间，又转向舟中游子和楼上相思之人。夜将尽，月已斜，离散的人还不知有多少能走在归路上。",
       "memoryCue": "把月亮当作路标：升起、照遍春江、停在楼上、斜落。中间记两问：谁先见月，谁在相思。",
       "sources": [
         {
           "label": "《全唐诗》卷一一七所录；「望相似」另作「只相似」",
           "url": "https://zh.wikisource.org/zh-hans/春江花月夜_(張若虛)"
+        },
+        {
+          "label": "《乐府诗集》卷四十七：曲名来历与同题作品",
+          "url": "https://www.shidianguji.com/book/NA12028/chapter/1m83rzlcj979c"
+        },
+        {
+          "label": "吴小如《说张若虚〈春江花月夜〉》",
+          "url": "https://ccj.pku.edu.cn/Article/DownLoad?id=271015633&type=ArticleFile#page=1"
         }
       ],
       "novelUses": [
@@ -282,13 +514,41 @@
         "艰难苦恨繁霜鬓，",
         "潦倒新停浊酒杯。"
       ],
+      "pinyin": {
+        "title": "dēng gāo",
+        "lines": [
+          "fēng jí tiān gāo yuán xiào āi",
+          "zhǔ qīng shā bái niǎo fēi huí",
+          "wú biān luò mù xiāo xiāo xià",
+          "bù jìn cháng jiāng gǔn gǔn lái",
+          "wàn lǐ bēi qiū cháng zuò kè",
+          "bǎi nián duō bìng dú dēng tái",
+          "jiān nán kǔ hèn fán shuāng bìn",
+          "liáo dǎo xīn tíng zhuó jiǔ bēi"
+        ]
+      },
       "scene": "有人在殿前吟诵，也有人借「无边落木」质疑一个年轻人何以写得出这样的诗。",
+      "background": "一般系于唐代宗大历二年（767）重阳，杜甫当时客居夔州（今重庆奉节一带）。登上江边高处，眼前是急风、落叶和奔流而下的长江；他想到自己多年客居、又老又病，连重阳时的一杯酒也停了。同在夔州所作的《九日五首》也写重阳有酒而因病不能多饮。",
+      "allusions": [
+        {
+          "quote": "繁霜鬓",
+          "source": {
+            "label": "《诗经·小雅·正月》",
+            "url": "https://zh.wikisource.org/zh-hans/詩經/正月"
+          },
+          "note": "有「正月繁霜」。仇兆鳌在这里同时引了《子夜歌》里的「霜鬓」，用这两处旧语来解释像落满白霜的鬓发。"
+        }
+      ],
       "meaning": "登高望见急风、飞鸟、落叶和奔涌长江。视野越开阔，诗人越觉得自己久客异乡、多病而孤独。末句写近来连浊酒也停了，把郁结落在一个寻常动作上。",
       "memoryCue": "首联看风、听猿、看鸟；颔联拿落叶向下与长江奔来相对；后四句由风景转到作客、多病、白发、停酒。",
       "sources": [
         {
           "label": "《杜工部集》卷十二、《全唐诗》卷二二七所录；「滚滚」另作「衮衮」",
           "url": "https://zh.wikisource.org/zh-hans/登高"
+        },
+        {
+          "label": "《说杜甫〈登高〉的“艰难”和“潦倒”二句》：系年及《九日五首》对读",
+          "url": "https://ccj.pku.edu.cn/Article/DownLoad?id=785044283297861&type=ArticleFile#page=1"
         }
       ],
       "novelUses": [
@@ -324,13 +584,37 @@
         "醉卧沙场君莫笑，",
         "古来征战几人回？"
       ],
+      "pinyin": {
+        "title": "liáng zhōu cí pú táo měi jiǔ yè guāng bēi",
+        "lines": [
+          "pú táo měi jiǔ yè guāng bēi",
+          "yù yǐn pí pá mǎ shàng cuī",
+          "zuì wò shā chǎng jūn mò xiào",
+          "gǔ lái zhēng zhàn jǐ rén huí"
+        ]
+      },
       "scene": "金殿比试时献出的边塞诗，不是王之涣的同题作。",
+      "background": "王翰沿用唐代乐曲《凉州》的曲名写边塞。《乐府诗集》引《乐苑》说，这支曲子在开元年间由西凉府都督郭知运进献。诗把读者带到将士的酒席上：美酒刚摆好，琵琶声已响，热闹里却问起出征的人有几个能回来。没有可靠记载能把这首诗定在某一年、某一场战事或某一次军宴上。",
+      "allusions": [
+        {
+          "quote": "夜光杯",
+          "source": {
+            "label": "《海内十洲记·凤麟洲》",
+            "url": "https://zh.wikisource.org/zh-hans/海內十洲記_(四庫全書本)"
+          },
+          "note": "讲过西胡向周穆王献「夜光常满杯」的传说，可以帮助理解诗中这件酒器的珍贵和异域色彩；不能据此说王翰写的正是传说中那只宝杯。"
+        }
+      ],
       "meaning": "酒已斟好，杯还未举，琵琶声就催起来了。前两句热闹，末两句忽然说到征战少有人归，把将士席间的痛快和命运的无常放在一起。",
       "memoryCue": "先记杯中酒，再听马上琵琶；从「莫笑」转到最后一句的反问。",
       "sources": [
         {
           "label": "《全唐诗》卷一五六，王翰《凉州词》第一首",
           "url": "https://zh.wikisource.org/zh-hans/涼州詞_(王翰)"
+        },
+        {
+          "label": "《乐府诗集》卷七十九：《凉州》曲的来历",
+          "url": "https://zh.wikisource.org/zh-hans/樂府詩集/079卷"
         }
       ],
       "novelUses": [
@@ -360,13 +644,35 @@
         "谁知盘中飧，",
         "粒粒皆辛苦。"
       ],
+      "pinyin": {
+        "title": "mǐn nóng chú hé rì dāng wǔ",
+        "lines": [
+          "chú hé rì dāng wǔ",
+          "hàn dī hé xià tǔ",
+          "shuí zhī pán zhōng sūn",
+          "lì lì jiē xīn kǔ"
+        ]
+      },
       "scene": "有人临场背出，有人在劳作时想起，诗里的热与汗不只出现在书上。",
+      "background": "唐人范摅《云溪友议》记载，李绅早年求取推荐时，曾把两首《古风》拿给吕温看，其中就有「锄禾日当午」。这条记载说的是诗早年如何送到别人手中，并未交代它是哪年、在哪块田边写的。《全唐诗》又把同一首诗收在聂夷中名下；本页依李绅名下的传本。",
       "meaning": "正午锄草，汗滴落在庄稼旁的泥土里。后两句从田头转到饭桌，让人想起盘里每一粒粮食从何而来。飧读 sūn，这里指饭食。",
       "memoryCue": "前两句跟着农人和汗水，后两句从田里跳到盘中。用首句找准这一首，别跟「春种一粒粟」混背。",
       "sources": [
         {
           "label": "《全唐诗》卷四八三《古风二首》第二首；按首句区分篇次",
           "url": "https://zh.wikisource.org/zh-hans/古風二首"
+        },
+        {
+          "label": "唐范摅《云溪友议》卷上：李绅以《古风》求知吕温",
+          "url": "https://zh.wikisource.org/zh-hans/雲溪友議_(四庫全書本)/卷上"
+        },
+        {
+          "label": "《全唐诗》卷六三六：聂夷中名下另一传本",
+          "url": "https://zh.wikisource.org/zh-hans/全唐詩/卷636#田家二首"
+        },
+        {
+          "label": "江苏理工学院人文学院：《锄禾日当午》作者辨",
+          "url": "https://rwxy.jsut.edu.cn/2022/1124/c6486a156979/page.htm"
         }
       ],
       "novelUses": [
@@ -564,7 +870,325 @@
         "安得羿善射，",
         "一箭落旄头。"
       ],
+      "pinyin": {
+        "title": "jīng luàn lí hòu tiān ēn liú yè láng yì jiù yóu shū huái zèng jiāng xià wéi tài shǒu liáng zǎi",
+        "lines": [
+          "tiān shàng bái yù jīng",
+          "shí èr lóu wǔ chéng",
+          "xiān rén fǔ wǒ dǐng",
+          "jié fà shòu cháng shēng",
+          "wù zhú shì jiān lè",
+          "pǒ qióng lǐ luàn qíng",
+          "jiǔ shí liù shèng jūn",
+          "fú yún guà kōng míng",
+          "tiān dì dǔ yī zhì",
+          "wèi néng wàng zhàn zhēng",
+          "shì shè bà wáng lüè",
+          "jiāng qī xuān miǎn róng",
+          "shí mìng nǎi dà miù",
+          "qì zhī hǎi shàng xíng",
+          "xué jiàn fān zì shěn",
+          "wéi wén jìng hé chéng",
+          "jiàn fēi wàn rén dí",
+          "wén qiè sì hǎi shēng",
+          "ér xì bù zú dào",
+          "wǔ yī chū xī jīng",
+          "lín dāng yù qù shí",
+          "kāng kǎi lèi zhān yīng",
+          "tàn jūn tì tǎng cái",
+          "biāo jǔ guàn qún yīng",
+          "kāi yán yǐn zǔ zhàng",
+          "wèi cǐ yuǎn cú zhēng",
+          "ān mǎ ruò fú yún",
+          "sòng yú piào qí tíng",
+          "gē zhōng bù jìn yì",
+          "bái rì luò kūn míng",
+          "shí yuè dào yōu zhōu",
+          "gē chán ruò luó xīng",
+          "jūn wáng qì běi hǎi",
+          "sǎo dì jiè cháng jīng",
+          "hū xī zǒu bǎi chuān",
+          "yān rán kě cuī qīng",
+          "xīn zhī bù dé yǔ",
+          "què yù qī péng yíng",
+          "wān hú jù tiān láng",
+          "xié shǐ bù gǎn zhāng",
+          "lǎn tì huáng jīn tái",
+          "hū tiān kū zhāo wáng",
+          "wú rén guì jùn gǔ",
+          "lù ěr kōng téng xiāng",
+          "yuè yì tǎng zài shēng",
+          "yú jīn yì bēn wáng",
+          "cuō tuó bù dé yì",
+          "qū mǎ huán guì xiāng",
+          "féng jūn tīng xián gē",
+          "sù mù zuò huá táng",
+          "bǎi lǐ dú tài gǔ",
+          "táo rán wò xī huáng",
+          "zhēng yuè chāng lè guǎn",
+          "kāi yán liè hú shāng",
+          "xián háo jiàn qīng é",
+          "duì zhú yǎn chéng háng",
+          "zuì wǔ fēn qǐ xí",
+          "qīng gē rào fēi liáng",
+          "huān yú wèi zhōng zhāo",
+          "zhì mǎn guī xián yáng",
+          "zǔ dào yōng wàn rén",
+          "gòng zhàng yáo xiāng wàng",
+          "yī bié gé qiān lǐ",
+          "róng kū yì yán liáng",
+          "yán liáng jǐ dù gǎi",
+          "jiǔ tǔ zhōng héng kuì",
+          "hàn jiǎ lián hú bīng",
+          "shā chén àn yún hǎi",
+          "cǎo mù yáo shā qì",
+          "xīng chén wú guāng cǎi",
+          "bái gǔ chéng qiū shān",
+          "cāng shēng jìng hé zuì",
+          "hán guān zhuàng dì jū",
+          "guó mìng xuán gē shū",
+          "cháng jǐ sān shí wàn",
+          "kāi mén nà xiōng qú",
+          "gōng qīng rú quǎn yáng",
+          "zhōng dǎng hǎi yǔ zū",
+          "èr shèng chū yóu yù",
+          "liǎng jīng suì qiū xū",
+          "dì zǐ xǔ zhuān zhēng",
+          "bǐng máo kòng qiáng chǔ",
+          "jié zhì fēi huán wén",
+          "jūn shī yōng xióng hǔ",
+          "rén xīn shī qù jiù",
+          "zéi shì téng fēng yǔ",
+          "wéi jūn gù fáng líng",
+          "chéng jié guàn zhōng gǔ",
+          "pú wò xiāng lú dǐng",
+          "cān xiá shù yáo quán",
+          "mén kāi jiǔ jiāng zhuǎn",
+          "zhěn xià wǔ hú lián",
+          "bàn yè shuǐ jūn lái",
+          "xún yáng mǎn jīng zhān",
+          "kōng míng shì zì wù",
+          "pò xié shàng lóu chuán",
+          "tú cì wǔ bǎi jīn",
+          "qì zhī ruò fú yān",
+          "cí guān bù shòu shǎng",
+          "fān zhé yè láng tiān",
+          "yè láng wàn lǐ dào",
+          "xī shàng lìng rén lǎo",
+          "sǎo dàng liù hé qīng",
+          "réng wéi fù shuāng cǎo",
+          "rì yuè wú piān zhào",
+          "hé yóu sù cāng hào",
+          "liáng mù chēng shén míng",
+          "shēn rén xù jiāo dào",
+          "yī tiǎn qīng yún kè",
+          "sān dēng huáng hè lóu",
+          "gù cán nǐ chǔ shì",
+          "xū duì yīng wǔ zhōu",
+          "fán shān bà qì jǐn",
+          "liáo luò tiān dì qiū",
+          "jiāng dài é méi xuě",
+          "chuān héng sān xiá liú",
+          "wàn gě cǐ zhōng lái",
+          "lián fān guò yáng zhōu",
+          "sòng cǐ wàn lǐ mù",
+          "kuàng rán sàn wǒ chóu",
+          "shā chuāng yǐ tiān kāi",
+          "shuǐ shù lǜ rú fà",
+          "kuī rì wèi xián shān",
+          "cù jiǔ xǐ dé yuè",
+          "wú wá yǔ yuè yàn",
+          "yǎo tiǎo kuā qiān hóng",
+          "hū lái shàng yún tī",
+          "hán xiào chū lián lóng",
+          "duì kè xiǎo chuí shǒu",
+          "luó yī wǔ chūn fēng",
+          "bīn guì qǐng xiū xī",
+          "zhǔ rén qíng wèi jí",
+          "lǎn jūn jīng shān zuò",
+          "jiāng bào kān dòng sè",
+          "qīng shuǐ chū fú róng",
+          "tiān rán qù diāo shì",
+          "yì xìng héng sù jīn",
+          "wú shí bù zhāo xún",
+          "zhū mén yōng hǔ shì",
+          "liè jǐ hé sēn sēn",
+          "jiǎn záo zhú shí kāi",
+          "yíng liú zhǎng qīng shēn",
+          "dēng tái zuò shuǐ gé",
+          "tǔ lùn duō yīng yīn",
+          "piàn cí guì bái bì",
+          "yī nuò qīng huáng jīn",
+          "wèi wǒ bù kuì jūn",
+          "qīng niǎo míng dān xīn",
+          "wǔ sè yún jiān què",
+          "fēi míng tiān shàng lái",
+          "chuán wén shè shū zhì",
+          "què fàng yè láng huí",
+          "nuǎn qì biàn hán gǔ",
+          "yán yān shēng sǐ huī",
+          "jūn dēng fèng chí qù",
+          "hū qì jiǎ shēng cái",
+          "jié quǎn shàng fèi yáo",
+          "xiōng nú xiào qiān qiū",
+          "zhōng yè sì wǔ tàn",
+          "cháng wèi dà guó yōu",
+          "jīng pèi jiā liǎng shān",
+          "huáng hé dāng zhōng liú",
+          "lián jī bù dé jìn",
+          "yìn mǎ kōng yí yóu",
+          "ān dé yì shàn shè",
+          "yī jiàn luò máo tóu"
+        ]
+      },
       "scene": "穿越后的修仙入门，或旁人目睹修士施展本领时借用这两句。",
+      "background": "安史之乱中，李白进入永王李璘的幕府。李璘兵败后，李白被判流放夜郎，遇赦后到了江夏，写这首长诗赠给款待他的韦良宰。诗里从早年的志向写到战乱、入永王军和获赦，又回忆与韦良宰饮宴、读他文章的情景。李白说自己受胁迫才登船，那是他在诗中的自述。此诗常系于乾元二年（759），遇赦的时间和地点另有考证。",
+      "allusions": [
+        {
+          "quote": "天上白玉京，十二楼五城",
+          "source": {
+            "label": "王琦《李太白集注》",
+            "url": "https://zh.wikisource.org/zh-hans/李太白集注_(四庫全書本)/卷11"
+          },
+          "note": "引《五星经》《抱朴子》等解释白玉京和昆仑仙境的楼城。李白用这些传说写开篇所向往的仙界。"
+        },
+        {
+          "quote": "剑非万人敌",
+          "source": {
+            "label": "《史记·项羽本纪》",
+            "url": "https://zh.wikisource.org/zh-hans/史記/卷007"
+          },
+          "note": "记项羽不肯只学对付一个人的剑术，要学能对付万人的本领。李白借「万人敌」反思自己早年学剑、作文的志向。"
+        },
+        {
+          "quote": "五噫出西京",
+          "source": {
+            "label": "《后汉书·逸民列传》",
+            "url": "https://zh.wikisource.org/zh-hans/後漢書/卷83"
+          },
+          "note": "记梁鸿路过京城，作《五噫歌》，把宫室的壮丽和百姓的辛劳放在一起。李白借梁鸿的遭遇写自己离京时的不平。"
+        },
+        {
+          "quote": "弯弧惧天狼，挟矢不敢张",
+          "source": {
+            "label": "《楚辞·九歌·东君》",
+            "url": "https://zh.wikisource.org/zh-hans/楚辭/九歌"
+          },
+          "note": "有「挟长矢兮射天狼」。李白把射天狼改为想张弓而不敢，用来写自己面对叛乱势力时的处境。"
+        },
+        {
+          "quote": "揽涕黄金台，呼天哭昭王",
+          "source": {
+            "label": "《战国策·燕策一》",
+            "url": "https://zh.wikisource.org/zh-hans/戰國策/卷29"
+          },
+          "note": "写燕昭王向郭隗问招贤之道。郭隗用重金买马骨打比方，劝他礼贤；乐毅等人后来赴燕。李白把黄金台、骏骨和乐毅连起来，感叹眼前无人爱惜人才。"
+        },
+        {
+          "quote": "陶然卧羲皇",
+          "source": {
+            "label": "陶渊明《与子俨等疏》",
+            "url": "https://zh.wikisource.org/zh-hans/與子儼等疏"
+          },
+          "note": "说自己卧在北窗下，遇到凉风，便自谓「羲皇上人」。李白借这一闲适形象写在韦良宰治下的太平光景。"
+        },
+        {
+          "quote": "清歌绕飞梁",
+          "source": {
+            "label": "《列子·汤问》",
+            "url": "https://zh.wikisource.org/zh-hans/列子/湯問篇"
+          },
+          "note": "写韩娥离开后，歌声仍仿佛绕在梁间，三日不绝。李白借来写席间歌声的余韵。"
+        },
+        {
+          "quote": "节制非桓文",
+          "source": {
+            "label": "《荀子·议兵》",
+            "url": "https://zh.wikisource.org/zh-hans/荀子/議兵篇"
+          },
+          "note": "提到齐桓公、晋文公治军有节制。李白说永王麾下有猛将，但不能与齐桓、晋文治军相比。"
+        },
+        {
+          "quote": "顾惭祢处士，虚对鹦鹉洲",
+          "source": {
+            "label": "祢衡《鹦鹉赋》序",
+            "url": "https://zh.wikisource.org/wiki/昭明文選/卷13"
+          },
+          "note": "写祢衡在江夏宴席上当场为鹦鹉作赋。李白面对鹦鹉洲，自叹才思不及这位前人。"
+        },
+        {
+          "quote": "一诺轻黄金",
+          "source": {
+            "label": "《史记·季布栾布列传》",
+            "url": "https://zh.wikisource.org/zh-hans/史記/卷100"
+          },
+          "note": "记楚地有谚语，说黄金百镒也不如季布一个承诺。李白借此赞韦良宰守信。"
+        },
+        {
+          "quote": "青鸟明丹心",
+          "source": {
+            "label": "《文选》李善注引阮籍《咏怀》",
+            "url": "https://zh.wikisource.org/wiki/昭明文選/卷31"
+          },
+          "note": "有「青鸟明我心」。这里改成「明丹心」，用来写彼此能明白真心。"
+        },
+        {
+          "quote": "暖气变寒谷",
+          "source": {
+            "label": "王琦《李太白集注》",
+            "url": "https://zh.wikisource.org/zh-hans/李太白集注_(四庫全書本)/卷11"
+          },
+          "note": "引邹衍吹律使寒谷回暖的传说。诗中用寒谷变暖比喻流放后遇赦。"
+        },
+        {
+          "quote": "炎烟生死灰",
+          "source": {
+            "label": "《史记·韩长孺列传》",
+            "url": "https://zh.wikisource.org/zh-hans/史記/卷108"
+          },
+          "note": "记韩安国入狱受辱，以「死灰独不复然乎」反问狱吏，后来又获任用。李白借死灰复燃写获赦后的转机。"
+        },
+        {
+          "quote": "忽弃贾生才",
+          "source": {
+            "label": "《史记·屈原贾生列传》",
+            "url": "https://zh.wikisource.org/zh-hans/史記/卷084"
+          },
+          "note": "写有才的贾谊遭权臣排挤，被贬为长沙王太傅。诗里的「贾生」是李白自比，写他对再被弃置的忧虑。"
+        },
+        {
+          "quote": "桀犬尚吠尧",
+          "source": {
+            "label": "《史记·淮阴侯列传》",
+            "url": "https://zh.wikisource.org/zh-hans/史記/卷092"
+          },
+          "note": "中，蒯通用「桀之犬可使吠尧」说明各为其主。李白借这一说法指战乱中仍为叛军卖力的人。"
+        },
+        {
+          "quote": "匈奴笑千秋",
+          "source": {
+            "label": "《汉书·车千秋传》",
+            "url": "https://zh.wikisource.org/zh-hans/漢書/卷066"
+          },
+          "note": "记车千秋因上书得到拔擢；匈奴单于听说这种用人方式，便拿来嘲笑汉朝。李白借古讽今，质疑朝廷用人。"
+        },
+        {
+          "quote": "连鸡不得进",
+          "source": {
+            "label": "《战国策·秦策一》",
+            "url": "https://zh.wikisource.org/zh-hans/戰國策/卷03"
+          },
+          "note": "把不能齐心的诸侯比作绑在一起、不能一同上栖架的鸡。李白借这个比喻写各路军队难以协同。"
+        },
+        {
+          "quote": "安得羿善射，一箭落旄头",
+          "source": {
+            "label": "《淮南子·本经训》",
+            "url": "https://zh.wikisource.org/zh-hans/淮南子/本經訓"
+          },
+          "note": "记羿奉命射日、解除灾害；「旄头」又是昴宿的别称，古人称其为胡星。李白把善射的羿和旄头写到一起，盼有人一举平乱。"
+        }
+      ],
       "meaning": "开篇从白玉京与仙人授长生写起，随即转入诗人对往事的回顾：早年求功名、在幽州忧思、安史之乱中的民生惨状、流放夜郎与遇赦。诗中也向韦良宰追忆旧游、致谢赞友。「清水出芙蓉，天然去雕饰」在这里用来称许韦良宰的文章；最后仍回到对国事的忧虑。",
       "memoryCue": "先背开头四句：白玉京 → 十二楼五城 → 仙人抚顶 → 结发长生。全篇可沿「仙境与旧志、幽州与战乱、夜郎与故友、遇赦仍忧国」分段记。",
       "sources": [
@@ -575,6 +1199,18 @@
         {
           "label": "《李太白集注》四库本卷十一（另有「未能忘战争」等异文）",
           "url": "https://zh.wikisource.org/zh-hans/李太白集注_(四庫全書本)/卷11"
+        },
+        {
+          "label": "《新唐书·李白传》：永王幕府、流夜郎与遇赦",
+          "url": "https://zh.wikisource.org/zh-hans/新唐書/卷202"
+        },
+        {
+          "label": "《日本中国学会报》研究所列通行系年（第 11 页）",
+          "url": "https://nippon-chugoku-gakkai.org/wp-content/uploads/2024/06/68-03.pdf#page=11"
+        },
+        {
+          "label": "陈俊强《从唐代法律的角度看李白长流夜郎》：遇赦时间与地点的不同考证",
+          "url": "https://www.his.ntnu.edu.tw/publish01/downloadfile.php?issue_id=27&locale=zh&paper_id=154&periodicalsDir=ASC&periodicalsOrder=Sorter_publish_date&periodicalsPage=5#page=1"
         }
       ],
       "novelUses": [
@@ -607,7 +1243,20 @@
         "鱼戏莲叶南，",
         "鱼戏莲叶北。"
       ],
+      "pinyin": {
+        "title": "jiāng nán",
+        "lines": [
+          "jiāng nán kě cǎi lián",
+          "lián yè hé tián tián",
+          "yú xì lián yè jiān",
+          "yú xì lián yè dōng",
+          "yú xì lián yè xī",
+          "yú xì lián yè nán",
+          "yú xì lián yè běi"
+        ]
+      },
       "scene": "水乡采莲。听到有人反复唱同一句，只换末尾一个字，就能认出这首民歌里很鲜明的重章叠句。",
+      "background": "这是一首以江南采莲为题的乐府古辞。郭茂倩《乐府诗集》把它列入相和歌的古曲，并未留下作者或初唱的时间。今天习惯说的江南多指长江下游，但汉代用法与今天不尽相同，这里的江南究竟偏指吴地还是楚地，仍有讨论。",
       "meaning": "江南到了采莲的时候，莲叶长得茂盛。鱼儿在莲叶之间游动，一会儿游到东边，一会儿游到西边，又游向南边和北边。",
       "memoryCue": "先记采莲、莲叶、鱼戏三个画面。最后四句开头一样，结尾按东、西、南、北走。",
       "sources": [
@@ -636,7 +1285,20 @@
         "野茫茫，",
         "风吹草低见牛羊。"
       ],
+      "pinyin": {
+        "title": "chì lè gē",
+        "lines": [
+          "chì lè chuān",
+          "yīn shān xià",
+          "tiān sì qióng lú",
+          "lǒng gài sì yě",
+          "tiān cāng cāng",
+          "yě máng máng",
+          "fēng chuī cǎo dī xiàn niú yáng"
+        ]
+      },
       "scene": "假如穿到阴山脚下，正发愁牧群在哪儿，先别急着问路：风一吹，草低了，牛羊才露出来。",
+      "background": "这首北朝歌谣写阴山下敕勒人的牧地。《乐府诗集》引《乐府广题》说，高欢攻玉璧受挫后，为了安定军心，请斛律金唱《敕勒》，自己也跟着唱。这里说的是一次传唱，不能据此认定歌是斛律金当场作的。书里还记载现存歌辞是由鲜卑语译来的说法。",
       "meaning": "阴山下的敕勒川，天空像一顶圆帐篷罩住四野。天色苍青，原野无边；风压低长草，才看见藏在草里的牛羊。",
       "memoryCue": "先报地名，再仰头看天，最后低头找牛羊。「见」读 xiàn，是显露的意思。",
       "sources": [
@@ -658,7 +1320,17 @@
         "欲穷千里目，",
         "更上一层楼。"
       ],
+      "pinyin": {
+        "title": "dēng guàn què lóu",
+        "lines": [
+          "bái rì yī shān jìn",
+          "huáng hé rù hǎi liú",
+          "yù qióng qiān lǐ mù",
+          "gèng shàng yī céng lóu"
+        ]
+      },
       "scene": "登楼远眺。站在楼上先看夕阳和黄河，再想怎样看得更远，诗的后两句就有了来由。",
+      "background": "诗写在黄河边的鹳雀楼上向远处眺望。沈括记载，河中府的鹳雀楼前望中条山，下临黄河。现按《全唐诗》的通行署名归王之涣；唐人编的《国秀集》却把这四句题作《登楼》，署名朱斌。现有材料不能坐实究竟是哪一位诗人在何年登楼作诗。",
       "meaning": "太阳贴着远山落下，黄河奔向大海。想看到更远的地方，就再登上一层楼。「穷」在这里是尽、达到尽头的意思。",
       "memoryCue": "前两句用「白日」对「黄河」，后两句记住先有愿望，再有动作。「穷」读 qióng。",
       "sources": [
@@ -669,6 +1341,14 @@
         {
           "label": "《登鹳雀楼》文本与署名异说 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/登鸛雀樓_(王之渙)"
+        },
+        {
+          "label": "《国秀集》卷下：朱斌《登楼》",
+          "url": "https://zh.wikisource.org/wiki/國秀集_(四部叢刊本)/卷下"
+        },
+        {
+          "label": "《梦溪笔谈》卷十五：河中府鹳雀楼",
+          "url": "https://zh.wikisource.org/zh-hant/夢溪筆談/卷15"
         }
       ]
     },
@@ -684,7 +1364,17 @@
         "举头望明月，",
         "低头思故乡。"
       ],
+      "pinyin": {
+        "title": "jìng yè sī",
+        "lines": [
+          "chuáng qián míng yuè guāng",
+          "yí shì dì shàng shuāng",
+          "jǔ tóu wàng míng yuè",
+          "dī tóu sī gù xiāng"
+        ]
+      },
       "scene": "异乡留宿。夜里见到地上一片白光，顺着误认、抬头、低头三个动作体会诗人的思乡。",
+      "background": "诗里写的是一个离乡的人，在安静的夜里看见月光，想起故乡。诗中没有交代地名和年月，难以据此确定李白当时住在哪里。早期传本有「床前看月光」「举头望山月」的写法，这里用的是今天更熟悉的版本。",
       "meaning": "床前洒着明亮的月光，乍看以为地上结了霜。抬头望见明月，低头便想起了故乡。",
       "memoryCue": "视线从地上移到月亮，再低回地面。两句动作记成一对，「举头」接「低头」。",
       "sources": [
@@ -726,7 +1416,17 @@
         "飞流直下三千尺，",
         "疑是银河落九天。"
       ],
+      "pinyin": {
+        "title": "wàng lú shān pù bù",
+        "lines": [
+          "rì zhào xiāng lú shēng zǐ yān",
+          "yáo kàn pù bù guà qián chuān",
+          "fēi liú zhí xià sān qiān chǐ",
+          "yí shì yín hé luò jiǔ tiān"
+        ]
+      },
       "scene": "山路上远望瀑布。通篇写的是从远处看到的景象，「三千尺」用夸张表现落差，便于区别诗句和实地测量。",
+      "background": "这是李白《望庐山瀑布水二首》的第二首。第一首从登上香炉峰写起，这一首只用四句写远望：日光照在山间，瀑布像挂在那里，又仿佛从极高处直落下来。题目和两首诗都能帮助定位这个庐山场景，但不能凭它们确定写于李白哪一次到庐山。",
       "meaning": "阳光照在香炉峰上，水雾仿佛泛着紫色。从远处看，瀑布悬在山前，水流从高处直冲而下，像银河从高天落下。",
       "memoryCue": "用「照、挂、下、落」串起四句，从两句远景切换到飞流和银河。",
       "sources": [
@@ -752,7 +1452,21 @@
         "白头搔更短，",
         "浑欲不胜簪。"
       ],
+      "pinyin": {
+        "title": "chūn wàng",
+        "lines": [
+          "guó pò shān hé zài",
+          "chéng chūn cǎo mù shēn",
+          "gǎn shí huā jiàn lèi",
+          "hèn bié niǎo jīng xīn",
+          "fēng huǒ lián sān yuè",
+          "jiā shū dǐ wàn jīn",
+          "bái tóu sāo gèng duǎn",
+          "hún yù bù shèng zān"
+        ]
+      },
       "scene": "战乱中等待家书。诗写于唐至德二载（757 年），对照当时长安的处境，就能明白春景里为何满是愁绪。",
+      "background": "安史之乱中，长安于天宝十五载（756 年）失守。杜甫去投奔新即位的唐肃宗，途中被叛军抓获，与家人分隔。《杜诗详注》引旧注，把这首诗系在次年三月，当时杜甫还没逃出长安。他望见城里的春草和花鸟，心里牵挂的却是战事和家人的消息。",
       "meaning": "京城遭战乱，山河依旧，城中春草杂树却长得茂密。时局和离别使花鸟也勾起悲伤。战火延续，家中的音信格外珍贵。满头白发愈发稀短，几乎插不住簪子。",
       "memoryCue": "分成四组记，城中景色、花鸟触动、战火家书、白发簪子。「簪」读 zān。",
       "sources": [
@@ -763,6 +1477,18 @@
         {
           "label": "《补注杜诗》卷十九 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/補註杜詩_(四庫全書本)/卷19"
+        },
+        {
+          "label": "《新唐书》卷二〇一：杜甫传",
+          "url": "https://zh.wikisource.org/zh-hans/新唐書/卷201#杜甫"
+        },
+        {
+          "label": "《杜诗详注》：《春望》系年",
+          "url": "https://ctext.org/wiki.pl?chapter=415726&if=en&remap=gb"
+        },
+        {
+          "label": "《普通话异读词审音表》：胜统读 shèng",
+          "url": "https://zh.wikisource.org/zh/普通话异读词审音表"
         }
       ]
     },
@@ -778,13 +1504,37 @@
         "我醉欲眠卿且去，",
         "明朝有意抱琴来。"
       ],
+      "pinyin": {
+        "title": "shān zhōng yǔ yōu rén duì zhuó",
+        "lines": [
+          "liǎng rén duì zhuó shān huā kāi",
+          "yī bēi yī bēi fù yī bēi",
+          "wǒ zuì yù mián qīng qiě qù",
+          "míng zhāo yǒu yì bào qín lái"
+        ]
+      },
       "scene": "假如在山中作客，主人醉了请你先走，先听完下半句：他还约你明早带琴来。",
+      "background": "诗里，李白写自己和一位隐居山中的人坐在花间对饮，醉了先散，第二天有兴再带琴来。诗没留下对饮人的姓名或确切地点，不能据此把「幽人」认作某一位朋友。古注指出，劝客人先走的话借了陶渊明的旧事。",
+      "allusions": [
+        {
+          "quote": "我醉欲眠卿且去",
+          "source": {
+            "label": "《宋书·隐逸传》",
+            "url": "https://zh.wikisource.org/zh-hans/宋書/卷93"
+          },
+          "note": "记载陶渊明饮酒先醉，就会对客人说「我醉欲眠，卿可去」。李白把「可」换成「且」，又接上明朝抱琴相会，写出熟朋友之间的自在。"
+        }
+      ],
       "meaning": "山花盛开，两人相对饮酒，一杯接一杯。我醉了想睡，你且回去；明天若还有兴致，就抱琴来吧。",
       "memoryCue": "前两句记地点和叠词，后两句记今晚先走、明早再来。「明朝」的「朝」读 zhāo。",
       "sources": [
         {
           "label": "《山中与幽人对酌》· 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/山中與幽人對酌"
+        },
+        {
+          "label": "《分类补注李太白诗》：「我醉欲眠」引陶潜事",
+          "url": "https://ctext.org/wiki.pl?chapter=249281&if=gb&remap=gb"
         }
       ]
     },
@@ -800,13 +1550,27 @@
         "世间无限丹青手，",
         "一片伤心画不成。"
       ],
+      "pinyin": {
+        "title": "jīn líng wǎn wàng",
+        "lines": [
+          "céng bàn fú yún guī wǎn cuì",
+          "yóu péi luò rì fàn qiū shēng",
+          "shì jiān wú xiàn dān qīng shǒu",
+          "yī piàn shāng xīn huà bù chéng"
+        ]
+      },
       "scene": "假如穿成一名金陵画工，给你山色、浮云和落日，你能画出来；可要怎么把秋声和伤心也画进去？",
+      "background": "高蟾是晚唐诗人。这首绝句从秋日傍晚远望金陵写起：斜阳、浮云和山色都能入画，心里的悲伤却画不出来。金陵是旧都，这片伤心可以读出怀古的意味；诗没有明说所伤是哪件事，确切作年也难以确定。",
       "meaning": "诗人追忆暮色中的青山和浮云，又写余晖里的秋声。世上纵有无数擅长绘画的人，这一片伤心却画不出来。",
       "memoryCue": "第一句看颜色，第二句听声响，后两句想画却画不成。「汎」读 fàn，同「泛」。",
       "sources": [
         {
           "label": "《金陵晚望》（含异文）· 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/金陵晚望"
+        },
+        {
+          "label": "《唐才子传》：高蟾",
+          "url": "https://www.shidianguji.com/mid-page/7661749631780929582"
         }
       ]
     },
@@ -822,13 +1586,31 @@
         "不识庐山真面目，",
         "只缘身在此山中。"
       ],
+      "pinyin": {
+        "title": "tí xī lín bì",
+        "lines": [
+          "héng kàn chéng lǐng cè chéng fēng",
+          "yuǎn jìn gāo dī gè bù tóng",
+          "bù shí lú shān zhēn miàn mù",
+          "zhǐ yuán shēn zài cǐ shān zhōng"
+        ]
+      },
       "scene": "同一座山，两人画得不一样。可以从他们站的位置入手，理解前两句写景怎样引出后两句的道理。",
+      "background": "元丰七年（1084），苏轼离开贬居多年的黄州，奉命改任汝州团练副使，途中游庐山。他在《东坡志林》中回忆，游山十多天，最后与常总禅师同游西林寺，又作了这一首。诗里正面、侧面、远近高低的差别，就来自人在山中换着位置看山的经历。",
       "meaning": "从正面看是连绵的山岭，从侧面看是高耸的山峰。远看、近看、高处看、低处看各不一样。看不清庐山的全貌，是因为自己就在山里。",
       "memoryCue": "先记两组视角，「横侧」和「远近高低」。末两句先写「不识」，再用「只缘」说明缘由。",
       "sources": [
         {
           "label": "《题西林壁》 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/題西林壁"
+        },
+        {
+          "label": "苏轼《东坡志林》卷一：自述游庐山、到西林作诗",
+          "url": "https://www.shidianguji.com/book/NGJ89241199902079142293/chapter/1ln2dzop6pxki"
+        },
+        {
+          "label": "《华南师范大学学报》：元丰七年庐山行程考",
+          "url": "https://journal-s.scnu.edu.cn/cn/article/pdf/preview/0eb070a9-b1ba-4a41-8383-702739d75511.pdf"
         }
       ]
     },
@@ -848,13 +1630,39 @@
         "从今若许闲乘月，",
         "拄杖无时夜叩门。"
       ],
+      "pinyin": {
+        "title": "yóu shān xī cūn",
+        "lines": [
+          "mò xiào nóng jiā là jiǔ hún",
+          "fēng nián liú kè zú jī tún",
+          "shān chóng shuǐ fù yí wú lù",
+          "liǔ àn huā míng yòu yī cūn",
+          "xiāo gǔ zhuī suí chūn shè jìn",
+          "yī guān jiǎn pǔ gǔ fēng cún",
+          "cóng jīn ruò xǔ xián chéng yuè",
+          "zhǔ zhàng wú shí yè kòu mén"
+        ]
+      },
       "scene": "山路看似走到了头，转过弯却进了村。小说常借「柳暗花明」写转机，原诗还写了农家的待客和村中的节俗。",
+      "background": "南宋乾道年间，陆游因支持张浚用兵等事被免官，回到故乡山阴（今浙江绍兴一带）。此诗通常系于乾道三年（1167）春，写他闲居时到村里做客：主人拿出腊酒和鸡豚，乡里也在准备春社，吹箫击鼓，迎接祭祀土地神的日子。诗没有说那一次出游具体是哪天。",
       "meaning": "农家的腊酒虽浑，丰年的鸡和猪肉却备得充足。穿过重山曲水，以为无路，柳荫和鲜花后又见村落。春社将近，箫鼓声响，村民衣着简朴。若能得闲，愿再趁月色拄杖叩门。",
       "memoryCue": "按做客、寻路、看春社、盼再访的顺序背。「豚」读 tún，「叩」读 kòu。",
       "sources": [
         {
           "label": "《游山西村》 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/遊山西村"
+        },
+        {
+          "label": "《宋史·陆游传》：免官归乡的经过",
+          "url": "https://zh.wikisource.org/zh-hans/宋史/卷395#陆游"
+        },
+        {
+          "label": "《剑南诗稿》卷一：乡居诗与《游山西村》原文",
+          "url": "https://www.shidianguji.com/zh/book/NGJ892411999023439306780/chapter/1lozcnpgalzcb"
+        },
+        {
+          "label": "四川大学转载：陆游山阴闲居与诗作系年",
+          "url": "https://www.scu.edu.cn/info/1202/41350.htm"
         }
       ]
     },
@@ -870,13 +1678,27 @@
         "君看一叶舟，",
         "出没风波里。"
       ],
+      "pinyin": {
+        "title": "jiāng shàng yú zhě",
+        "lines": [
+          "jiāng shàng wǎng lái rén",
+          "dàn ài lú yú měi",
+          "jūn kàn yī yè zhōu",
+          "chū mò fēng bō lǐ"
+        ]
+      },
       "scene": "假如你在江边等一盘鲈鱼，店家问鱼从哪儿来。别光看菜单，抬眼看看风浪里的小舟。",
+      "background": "《宋文鉴》把这首诗收在范仲淹名下，未记写于何年何地。诗写的是江边往来的人都爱吃鲈鱼，转头却见打鱼的小船在风浪中时隐时现。它把吃鱼和打鱼放在同一处写，至于诗人在哪条江、哪次亲眼所见，不能从诗里定下来。",
       "meaning": "江边往来的人只知道鲈鱼鲜美。你看看那叶小船吧，它在风浪里起伏，一会儿看得见，一会儿被浪遮住。",
       "memoryCue": "前两句站在食客这边，后两句把目光移到渔人的船上。「出没」的「没」读 mò。",
       "sources": [
         {
           "label": "《江上渔者》（见《宋文鉴》卷二十六）· 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/江上漁者"
+        },
+        {
+          "label": "《宋文鉴》卷二十六：范仲淹《江上渔者》",
+          "url": "https://zh.wikisource.org/zh-hans/宋文鑑_(四庫全書本)/卷026"
         }
       ]
     },
@@ -892,13 +1714,27 @@
         "知有儿童挑促织，",
         "夜深篱落一灯明。"
       ],
+      "pinyin": {
+        "title": "yè shū suǒ jiàn",
+        "lines": [
+          "xiāo xiāo wú yè sòng hán shēng",
+          "jiāng shàng qiū fēng dòng kè qíng",
+          "zhī yǒu ér tóng tiǎo cù zhī",
+          "yè shēn lí luò yī dēng míng"
+        ]
+      },
       "scene": "假如你是秋夜赶路的旅人，远远看到篱笆边亮着一盏灯。诗人先猜孩子在捉蟋蟀，最后才把线索告诉你。",
+      "background": "南宋的叶绍翁把这首诗写成秋夜客居所见。诗里交代了江上秋风触动「客情」，却没有写是在哪条江、哪一年。作者听见梧叶作响，看见篱边深夜还有一盏灯，才猜那里是孩子在拨弄蟋蟀；这件事是由灯光推想出来的。",
       "meaning": "梧桐叶瑟瑟作响，江上的秋风触动客居之情。深夜还有一盏灯亮在篱笆边，想来是孩子举灯拨弄蟋蟀。",
       "memoryCue": "先听叶声，再想客居之情；末两句先说猜想，再亮出那盏灯。「挑」读 tiǎo，「促织」是蟋蟀。",
       "sources": [
         {
           "label": "《夜书所见》· 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/夜書所見"
+        },
+        {
+          "label": "《两宋名贤小集》卷二六〇：叶绍翁《靖逸小稿》",
+          "url": "https://zh.wikisource.org/zh-hans/兩宋名賢小集_(四庫全書本)/卷260"
         }
       ]
     },
@@ -917,13 +1753,30 @@
         "争渡，",
         "惊起一滩鸥鹭。"
       ],
+      "pinyin": {
+        "title": "rú mèng lìng cháng jì xī tíng rì mù",
+        "lines": [
+          "cháng jì xī tíng rì mù",
+          "chén zuì bù zhī guī lù",
+          "xìng jìn wǎn huí zhōu",
+          "wù rù ǒu huā shēn chù",
+          "zhēng dù",
+          "zhēng dù",
+          "jīng qǐ yī tān ōu lù"
+        ]
+      },
       "scene": "假如穿成同游的船客，天快黑了却划进荷塘。刚才还没认出方向，乱划几桨，先把水鸟吓飞了。",
+      "background": "这首词一开头就说「常记」，是在回想旧游。那天在水边亭子玩到傍晚，酒后晚归，船误进了荷花深处，惊飞一滩水鸟。宋人编的《乐府雅词》收在「李易安」名下，没有注明是哪一年作的，也不能仅凭「溪亭」认定就是济南某一处亭子。",
       "meaning": "常想起溪亭日落时，喝醉后找不到归路。玩到尽兴，晚归时却把船划进荷花深处。急忙划船，惊飞了一滩鸥鹭。",
       "memoryCue": "按「日暮、迷路、回舟、入荷、惊鸟」背。两声「争渡」不要漏掉，是全词最急的一拍。",
       "sources": [
         {
           "label": "《漱玉词》· 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(常記溪亭日暮)"
+        },
+        {
+          "label": "曾慥《乐府雅词》词下：李易安《如梦令》",
+          "url": "https://zh.wikisource.org/zh/樂府雅詞_(四部叢刊本)/詞下"
         }
       ]
     },
@@ -941,13 +1794,33 @@
         "似曾相识燕归来。",
         "小园香径独徘徊。"
       ],
+      "pinyin": {
+        "title": "huàn xī shā yī qǔ xīn cí jiǔ yī bēi",
+        "lines": [
+          "yī qǔ xīn cí jiǔ yī bēi",
+          "qù nián tiān qì jiù tíng tái",
+          "xī yáng xī xià jǐ shí huí",
+          "wú kě nài hé huā luò qù",
+          "sì céng xiāng shí yàn guī lái",
+          "xiǎo yuán xiāng jìng dú pái huái"
+        ]
+      },
       "scene": "假如穿越后又坐回去年的亭子，听的曲子是新的，眼前的亭台还是旧的。想想什么回得来，什么回不去。",
+      "background": "词里写晏殊在暮春饮酒，眼前亭台和天气让他想起去年。宋人吴曾记了一则对句故事：晏殊路过扬州大明寺，见落花想起自己久未对出的上句，王琪当场接了「似曾相识燕归来」。晏殊另一首诗也用了这两句；这则笔记可以解释名句的来历，不能据此确定整首词何时何地写成。",
       "meaning": "一支新曲、一杯酒，眼前天气和亭台如同去年。西下的夕阳何时回来？落花留不住，归燕却似曾相识，最后只剩自己在园中小径来回走。",
       "memoryCue": "先记「新词、旧亭、夕阳」，再把「花落去」和「燕归来」配对，最后留一个人在小园。",
       "sources": [
         {
           "label": "《浣溪沙》原文及宋人笔记所录对句故事 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/浣溪沙_(晏殊)"
+        },
+        {
+          "label": "吴曾《能改斋漫录》卷十一：王琪对句的记载",
+          "url": "https://zh.wikisource.org/zh-hans/能改齋漫錄_(四庫全書本)/卷11"
+        },
+        {
+          "label": "晏殊《假中示判官张寺丞王校勘》：同一联也见于此诗",
+          "url": "https://zh.wikisource.org/zh-hant/兩宋名賢小集_(四庫全書本)/卷110"
         }
       ]
     },
@@ -967,13 +1840,31 @@
         "零落成泥碾作尘，",
         "只有香如故。"
       ],
+      "pinyin": {
+        "title": "bǔ suàn zǐ yǒng méi",
+        "lines": [
+          "yì wài duàn qiáo biān",
+          "jì mò kāi wú zhǔ",
+          "yǐ shì huáng hūn dú zì chóu",
+          "gèng zhuó fēng hé yǔ",
+          "wú yì kǔ zhēng chūn",
+          "yī rèn qún fāng dù",
+          "líng luò chéng ní niǎn zuò chén",
+          "zhǐ yǒu xiāng rú gù"
+        ]
+      },
       "scene": "假如在驿站外避雨，断桥边一树梅花无人照看。词的下片不争谁开得更艳，而问花落以后还剩什么。",
+      "background": "传本题作「咏梅」，没有留下可确定的作年和地点。陆游把梅花写在驿站外的断桥边，让它独自迎着黄昏的风雨。读这首词，可以把不争春、落地仍有香气的梅花看作词人的自况，但不必把断桥当成他曾到过的某座桥。",
       "meaning": "断桥边的梅花独自开放，黄昏又遇风雨。它不想争夺春色，任别的花妒忌；即便凋落，被碾成泥尘，香气仍如从前。",
       "memoryCue": "上片记「桥边、黄昏、风雨」，下片记「不争、成尘、留香」。「著」在这里读 zhuó，有遭遇之意。",
       "sources": [
         {
           "label": "《卜算子·咏梅》原文及「只／惟」异文 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/卜算子_(陸游)"
+        },
+        {
+          "label": "《西昌学院学报》：古人如何借咏梅寄托身世",
+          "url": "https://xbsk.xcc.edu.cn/xcxyxbsk/article/html/20240306014"
         }
       ]
     },
@@ -993,13 +1884,35 @@
         "旧时茅店社林边，",
         "路转溪桥忽见。"
       ],
+      "pinyin": {
+        "title": "xī jiāng yuè yè xíng huáng shā dào zhōng",
+        "lines": [
+          "míng yuè bié zhī jīng què",
+          "qīng fēng bàn yè míng chán",
+          "dào huā xiāng lǐ shuō fēng nián",
+          "tīng qǔ wā shēng yī piàn",
+          "qī bā gè xīng tiān wài",
+          "liǎng sān diǎn yǔ shān qián",
+          "jiù shí máo diàn shè lín biān",
+          "lù zhuǎn xī qiáo hū xiàn"
+        ]
+      },
       "scene": "假如你半夜经过稻田，天开始滴雨，绕过溪桥才看见熟悉的茅店。路上听到的蛙声，比看到的星星还容易记住。",
+      "background": "词题记的是辛弃疾夜走黄沙道，黄沙岭在今江西上饶。一般把这首词放在他退居上饶的时期，具体哪一年并不确定。词里先有蝉声、蛙声和稻香，接着山前落雨，转过溪桥才突然看见熟悉的茅店。",
       "meaning": "月光惊动枝头的鹊，半夜清风里传来蝉声。稻花香中，人谈丰年，田里蛙鸣成片。天边几颗星，山前几点雨；路过溪桥转个弯，社林边旧识的茅店忽然出现。",
       "memoryCue": "上片背「鹊、蝉、稻香、蛙声」，下片用「七八个星、两三点雨」带出转弯见店。「见」读 xiàn。",
       "sources": [
         {
           "label": "《西江月·夜行黄沙道中》· 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/西江月_(辛棄疾)"
+        },
+        {
+          "label": "《同舟共进》：辛弃疾在上饶带湖的生活与黄沙古道",
+          "url": "https://www.gdszx.gov.cn/attachment/0/0/412/38812.pdf#page=79"
+        },
+        {
+          "label": "统编六年级上册语文：《西江月·夜行黄沙道中》",
+          "url": "https://c1.ykt.cbern.com.cn/合并电子教材/0321/统编版/小学/语文/六年级/义务教育教科书·语文六年级上册.pdf#page=14"
         }
       ]
     },
@@ -1030,13 +1943,76 @@
         "但愿人长久，",
         "千里共婵娟。"
       ],
+      "pinyin": {
+        "title": "shuǐ diào gē tóu míng yuè jǐ shí yǒu",
+        "lines": [
+          "míng yuè jǐ shí yǒu",
+          "bǎ jiǔ wèn qīng tiān",
+          "bù zhī tiān shàng gōng què",
+          "jīn xī shì hé nián",
+          "wǒ yù chéng fēng guī qù",
+          "yòu kǒng qióng lóu yù yǔ",
+          "gāo chù bù shèng hán",
+          "qǐ wǔ nòng qīng yǐng",
+          "hé sì zài rén jiān",
+          "zhuǎn zhū gé",
+          "dī qǐ hù",
+          "zhào wú mián",
+          "bù yīng yǒu hèn",
+          "hé shì cháng xiàng bié shí yuán",
+          "rén yǒu bēi huān lí hé",
+          "yuè yǒu yīn qíng yuán quē",
+          "cǐ shì gǔ nán quán",
+          "dàn yuàn rén cháng jiǔ",
+          "qiān lǐ gòng chán juān"
+        ]
+      },
       "scene": "假如穿到宋人的中秋宴上，众人都在看月，你却想起远方的亲人。苏轼在词前的小序里说，这首词也寄托着对弟弟子由的思念。",
+      "background": "熙宁九年（1076）中秋，苏轼在密州做知州。小序说他饮酒直到天亮，大醉后写下此词，也想念弟弟苏辙。此时苏辙在齐州任职。词从仰头问月写到相隔千里仍能同看月亮，是中秋不能团聚时写给远方亲人的心意。",
+      "allusions": [
+        {
+          "quote": "明月几时有，把酒问青天",
+          "source": {
+            "label": "李白《把酒问月》",
+            "url": "https://zh.wikisource.org/zh-hans/把酒問月"
+          },
+          "note": "先问「青天有月来几时」，再停杯发问。苏轼化用这个开头，把举杯问月写成自己的中秋夜。"
+        },
+        {
+          "quote": "今夕是何年",
+          "source": {
+            "label": "唐传奇《周秦行纪》",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/SSID-12902479_%E6%95%99%E5%9D%8A%E8%A8%98_%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B9%9D%E7%A8%AE.pdf#page=17"
+          },
+          "note": "中的诗也问「今夕是何年」。苏轼借这句设想：地上过的是中秋，天上的日子却未必和人间一样。"
+        },
+        {
+          "quote": "我欲乘风归去",
+          "source": {
+            "label": "《列子·黄帝》",
+            "url": "https://zh.wikisource.org/zh-hans/列子/黃帝篇"
+          },
+          "note": "写列子能够「乘风而归」。苏轼借乘风的想象，把仰望月宫变成仿佛真能到天上去。"
+        },
+        {
+          "quote": "千里共婵娟",
+          "source": {
+            "label": "谢庄《月赋》",
+            "url": "https://zh.wikisource.org/zh-hans/月賦"
+          },
+          "note": "有「隔千里兮共明月」。苏轼把遥隔千里仍共赏一轮明月的意思写成对亲人的祝愿。"
+        }
+      ],
       "meaning": "词人举杯问月，想乘风去天上，又怕高处太冷，不如留在人间起舞。月光转过楼阁，照着未眠人；人难免聚散，月也有圆缺。只盼彼此长久安好，纵隔千里仍能同赏明月。",
       "memoryCue": "上片从问天走到留在人间；下片从月照无眠走到千里共月。「婵娟」在这里指美好的月亮。",
       "sources": [
         {
           "label": "《水调歌头》小序、原文与「惟／又」等异文 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/水調歌頭_(明月幾時有)"
+        },
+        {
+          "label": "香港教育局：《水调歌头》小序、写作背景及用典",
+          "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/CDI020191559_notes.pdf#page=8"
         }
       ],
       "novelUses": [
@@ -1073,13 +2049,28 @@
         "夕阳西下，",
         "断肠人在天涯。"
       ],
+      "pinyin": {
+        "title": "tiān jìng shā qiū sī",
+        "lines": [
+          "kū téng lǎo shù hūn yā",
+          "xiǎo qiáo liú shuǐ rén jiā",
+          "gǔ dào xī fēng shòu mǎ",
+          "xī yáng xī xià",
+          "duàn cháng rén zài tiān yá"
+        ]
+      },
       "scene": "假如沿古道赶路，先看见乌鸦有树可归，再看见桥边有人家，自己的落脚处却还不知道在哪儿。",
+      "background": "这是元代的一支小令，写秋日黄昏一名旅人骑着瘦马走在古道上。早期的《中原音韵》已收录此曲，称它为「秋思之祖」，但没有署名。后世常归在马致远名下，也有学者认为作者不明。具体哪一年、在哪里写成，不能从曲中确定。",
       "meaning": "黄昏的鸦落在绕着枯藤的老树上，小桥流水旁有人家。古道上吹着西风，瘦马仍在赶路。夕阳落下，漂泊在天涯的人愁肠难解。",
       "memoryCue": "前三句各记三个意象：藤树鸦、桥水家、道风马。最后从夕阳落到那个还在路上的人。",
       "sources": [
         {
           "label": "《天净沙·秋思》通行本及「人家／平沙」异文 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/天淨沙·秋思"
+        },
+        {
+          "label": "云南师范大学文学院：《天净沙·秋思》的早期传本与作者争议",
+          "url": "https://wxy.ynnu.edu.cn/info/1029/2674.htm"
         }
       ]
     },
@@ -1095,13 +2086,27 @@
         "落红不是无情物，",
         "化作春泥更护花。"
       ],
+      "pinyin": {
+        "title": "jǐ hài zá shī qí wǔ",
+        "lines": [
+          "hào dàng lí chóu bái rì xié",
+          "yín biān dōng zhǐ jí tiān yá",
+          "luò hóng bù shì wú qíng wù",
+          "huà zuò chūn ní gèng hù huā"
+        ]
+      },
       "scene": "离京出城。写离别的两句紧接着落花护新花的比喻，这个转折让诗从个人愁绪写到离开之后仍能做的事。",
+      "background": "道光十九年（1839），也就是己亥年，龚自珍辞去官职，离开北京南归，后来又北上接家眷。《己亥杂诗》是他这年往返途中写成的组诗。这一首写初离京时的心情：虽然有离愁，仍盼自己离开官场以后能做些有益的事。",
       "meaning": "夕阳西斜，离愁浩荡，诗人挥鞭向东，从此远离京城。落花依然有情，它化作泥土，继续滋养来年的花。",
       "memoryCue": "前两句记日斜、鞭东指，后两句顺着「落红 → 春泥 → 护花」背。",
       "sources": [
         {
           "label": "《己亥杂诗》第五首 · 维基文库",
           "url": "https://zh.wikisource.org/zh-hans/己亥雜詩#其五"
+        },
+        {
+          "label": "浙江省社科联：龚自珍辞官南归与《己亥杂诗》",
+          "url": "https://www.zjskw.gov.cn/art/2024/1/4/art_1229515903_56486.html"
         }
       ]
     },
@@ -1201,7 +2206,167 @@
         "命仆夫而就驾，吾将归乎东路。",
         "揽𬴂辔以抗策，怅盘桓而不能去。"
       ],
+      "pinyin": {
+        "title": "luò shén fù",
+        "lines": [
+          "huáng chū sān nián yú cháo jīng shī huán jì luò chuān",
+          "gǔ rén yǒu yán sī shuǐ zhī shén míng yuē fú fēi",
+          "gǎn sòng yù duì chǔ wáng shén nǚ zhī shì suì zuò sī fù",
+          "qí cí yuē",
+          "yú cóng jīng yù yán guī dōng fān",
+          "bèi yī què yuè huán yuán jīng tōng gǔ líng jǐng shān",
+          "rì jì xī qīng chē dài mǎ fán",
+          "ěr nǎi shuì jià hū héng gāo mò sì hū zhī tián róng yǔ hū yáng lín liú miǎn hū luò chuān",
+          "yú shì jīng yí shén hài hū yān sī sàn fǔ zé wèi chá yǎng yǐ shū guān dǔ yī lì rén yú yán zhī pàn",
+          "nǎi yuán yù zhě ér gào zhī yuē",
+          "ěr yǒu dí yú bǐ zhě hū",
+          "bǐ hé rén sī",
+          "ruò cǐ zhī yàn yě",
+          "yù zhě duì yuē",
+          "chén wén hé luò zhī shén míng yuē fú fēi",
+          "rán zé jūn wáng suǒ jiàn wú nǎi shì hū",
+          "qí zhuàng ruò hé",
+          "chén yuàn wén zhī",
+          "yú gào zhī yuē",
+          "qí xíng yě",
+          "piān ruò jīng hóng wǎn ruò yóu lóng",
+          "róng yào qiū jú huá mào chūn sōng",
+          "fǎng fú xī ruò qīng yún zhī bì yuè piāo yáo xī ruò liú fēng zhī huí xuě",
+          "yuǎn ér wàng zhī jiǎo ruò tài yáng shēng zhāo xiá",
+          "pò ér chá zhī zhuó ruò fú qú chū lù bō",
+          "nóng xiān dé zhōng xiū duǎn hé dù",
+          "jiān ruò xuē chéng yāo rú yuē sù",
+          "yán jǐng xiù xiàng hào zhì chéng lù",
+          "fāng zé wú jiā qiān huá fú yù",
+          "yún jì é é xiū méi lián juān",
+          "dān chún wài lǎng hào chǐ nèi xiān",
+          "míng móu shàn lài yè fǔ chéng quán",
+          "guī zī yàn yì yí jìng tǐ xián",
+          "róu qíng chuò tài mèi yú yǔ yán",
+          "qí fú kuàng shì gǔ xiàng yìng tú",
+          "pī luó yī zhī cuǐ càn xī ěr yáo bì zhī huá jū",
+          "dài jīn cuì zhī shǒu shì zhuì míng zhū yǐ yào qū",
+          "jiàn yuǎn yóu zhī wén lǚ yè wù xiāo zhī qīng jū",
+          "wēi yōu lán zhī fāng ǎi xī bù chí chú yú shān yú",
+          "yú shì hū yān zòng tǐ yǐ áo yǐ xī",
+          "zuǒ yǐ cǎi máo yòu yìn guì qí",
+          "rǎng hào wàn yú shén hǔ xī cǎi tuān lài zhī xuán zhī",
+          "yú qíng yuè qí shū měi xī xīn zhèn dàng ér bù yí",
+          "wú liáng méi yǐ jiē huān xī tuō wēi bō ér tōng cí",
+          "yuàn chéng sù zhī xiān dá xī jiě yù pèi yǐ yāo zhī",
+          "jiē jiā rén zhī xìn xiū qiāng xí lǐ ér míng shī",
+          "kàng qióng dì yǐ hè yú xī zhǐ qián yuān ér wéi qī",
+          "zhí juàn juàn zhī kuǎn shí xī jù sī líng zhī wǒ qī",
+          "gǎn jiāo fǔ zhī qì yán xī chàng yóu yù ér hú yí",
+          "shōu hé yán ér jìng zhì xī shēn lǐ fáng yǐ zì chí",
+          "yú shì luò líng gǎn yān xǐ yǐ páng huáng",
+          "shén guāng lí hé zhà yīn zhà yáng",
+          "sǒng qīng qū yǐ hè lì ruò jiāng fēi ér wèi xiáng",
+          "jiàn jiāo tú zhī yù liè bù héng bó ér liú fāng",
+          "chāo cháng yín yǐ yǒng mù xī shēng āi lì ér mí cháng",
+          "ěr nǎi zhòng líng zá tà mìng chóu xiào lǚ",
+          "huò xì qīng liú huò xiáng shén zhǔ",
+          "huò cǎi míng zhū huò shí cuì yǔ",
+          "cóng nán xiāng zhī èr fēi xié hàn bīn zhī yóu nǚ",
+          "tàn páo guā zhī wú pǐ xī yǒng qiān niú zhī dú chǔ",
+          "yáng qīng guī zhī yī mǐ xī yì xiū xiù yǐ yán zhù",
+          "tǐ xùn fēi fú piāo hū ruò shén",
+          "líng bō wēi bù luó wà shēng chén",
+          "dòng wú cháng zé ruò wēi ruò ān",
+          "jìn zhǐ nán qī ruò wǎng ruò huán",
+          "zhuǎn miǎn liú jīng guāng rùn yù yán",
+          "hán cí wèi tǔ qì ruò yōu lán",
+          "huá róng ē nuó lìng wǒ wàng cān",
+          "yú shì píng yì shōu fēng chuān hòu jìng bō",
+          "féng yí míng gǔ nǚ wā qīng gē",
+          "téng wén yú yǐ jǐng shèng míng yù luán yǐ xié shì",
+          "liù lóng yǎn qí qí shǒu zài yún chē zhī róng yì",
+          "jīng ní yǒng ér jiā gǔ shuǐ qín xiáng ér wéi wèi",
+          "yú shì yuè běi zhǐ guò nán gāng yū sù lǐng huí qīng yáng",
+          "dòng zhū chún yǐ xú yán chén jiāo jiē zhī dà gāng",
+          "hèn rén shén zhī dào shū xī yuàn shèng nián zhī mò dāng",
+          "kàng luó mèi yǐ yǎn tì xī lèi liú jīn zhī láng láng",
+          "dào liáng huì zhī yǒng jué xī āi yī shì ér yì xiāng",
+          "wú wēi qíng yǐ xiào ài xī xiàn jiāng nán zhī míng dāng",
+          "suī qián chǔ yú tài yīn cháng jì xīn yú jūn wáng",
+          "hū bù wù qí suǒ shè chàng shén xiāo ér bì guāng",
+          "yú shì bèi xià líng gāo zú wǎng shén liú",
+          "yí qíng xiǎng xiàng gù wàng huái chóu",
+          "jì líng tǐ zhī fù xíng yù qīng zhōu ér shàng sù",
+          "fú cháng chuān ér wàng fǎn sī mián mián ér zēng mù",
+          "yè gěng gěng ér bù mèi zhān fán shuāng ér zhì shǔ",
+          "mìng pú fū ér jiù jià wú jiāng guī hū dōng lù",
+          "lǎn fēi pèi yǐ kàng cè chàng pán huán ér bù néng qù"
+        ]
+      },
       "scene": "招亲文会上改地名献赋，校园检讨台上借赋抒情。",
+      "background": "赋序把故事放在魏文帝黄初三年（222）：曹植入京朝见，回封地时渡过洛水。他说自己受宋玉所写楚王与神女的故事启发，写下人神相遇而不能相守的一段想象。唐代李善据《三国志》等材料认为入朝应在黄初四年（223），年份有异说。后世的「感甄」传说把洛神说成甄后，不能当作确证的写作缘由。",
+      "allusions": [
+        {
+          "quote": "名曰宓妃",
+          "source": {
+            "label": "《楚辞·离骚》",
+            "url": "https://zh.wikisource.org/zh-hans/離騷"
+          },
+          "note": "早已写到诗人让丰隆驾云去寻找宓妃。曹植笔下的宓妃是洛水女神，也是整篇赋的主角。"
+        },
+        {
+          "quote": "翩若惊鸿，婉若游龙",
+          "source": {
+            "label": "宋玉《神女赋》",
+            "url": "https://zh.wikisource.org/zh-hans/神女賦_(宋玉)"
+          },
+          "note": "写神女「婉若游龙乘云翔」。曹植将游龙和惊飞的鸿雁并置，写洛神姿态轻盈、宛转。"
+        },
+        {
+          "quote": "腰如约素",
+          "source": {
+            "label": "宋玉《登徒子好色赋》",
+            "url": "https://zh.wikisource.org/zh-hans/登徒子好色賦"
+          },
+          "note": "写东家女子「腰如束素」。曹植将「束素」换成「约素」，同样以束起的白绢比喻纤细的腰身。"
+        },
+        {
+          "quote": "感交甫之弃言兮",
+          "source": {
+            "label": "《列仙传·江妃二女》",
+            "url": "https://zh.wikisource.org/zh-hans/列仙傳#江妃二女"
+          },
+          "note": "记郑交甫在水边遇见神女，求得玉佩，走出几步后，玉佩和神女都不见了。想到这个故事，赋中的人也怕洛神的约定会落空。"
+        },
+        {
+          "quote": "从南湘之二妃，携汉滨之游女",
+          "source": {
+            "label": "《文选》李善注",
+            "url": "https://ctext.org/wiki.pl?chapter=745308&if=gb"
+          },
+          "note": "将「南湘二妃」解作舜的两位妃子娥皇、女英，又引《诗经·汉广》「汉有游女，不可求思」。曹植让旧典中的水边女子成为洛神的伴侣。"
+        },
+        {
+          "quote": "叹匏瓜之无匹兮，咏牵牛之独处",
+          "source": {
+            "label": "《文选》李善注",
+            "url": "https://ctext.org/wiki.pl?chapter=745308&if=gb"
+          },
+          "note": "引《史记·天官书》等解释匏瓜和牵牛，两者都是星名；又引阮瑀《止欲赋》写星辰无伴的句子。洛神借天上星辰诉说自己无法与人相守。"
+        },
+        {
+          "quote": "屏翳收风，川后静波。冯夷鸣鼓，女娲清歌",
+          "source": {
+            "label": "《文选》李善注",
+            "url": "https://ctext.org/wiki.pl?chapter=745308&if=gb"
+          },
+          "note": "引曹植《诘洛文》说屏翳掌风，并将川后解作河伯；冯夷也是传说中的水神。风停、水静、神灵奏乐，写的是洛神离去时的场面。"
+        },
+        {
+          "quote": "抗罗袂以掩涕兮，泪流襟之浪浪",
+          "source": {
+            "label": "《楚辞·离骚》",
+            "url": "https://zh.wikisource.org/zh-hans/離騷"
+          },
+          "note": "有「揽茹蕙以掩涕兮，霑余襟之浪浪」。曹植化用掩泪湿襟的句式，改成洛神以衣袖拭泪，写她临别的不舍。"
+        }
+      ],
       "meaning": "曹植写自己渡过洛水时，恍惚看见洛神宓妃。两人以玉佩相通，却因人神殊途而告别。赋从相遇写到凝望，再写离别后辗转追寻，把难以言明的眷恋写进了洛水的光影。",
       "memoryCue": "先串起「洛水相逢、描摹容姿、赠佩传情、人神分别、追望不去」。背描摹段时，先记惊鸿与游龙，再用「远望／近察」对照朝霞和出水芙蕖。",
       "sources": [
@@ -1212,6 +2377,22 @@
         {
           "label": "《古今图书集成》闺媛典收录本",
           "url": "https://www.shidianguji.com/book/GJTS16/chapter/1lphsrik7dx5b"
+        },
+        {
+          "label": "《文选》李善注：黄初三、四年之辨及旧典",
+          "url": "https://ctext.org/wiki.pl?chapter=745308&if=gb"
+        },
+        {
+          "label": "故宫博物院《洛神赋》：赋序与「感甄」传说",
+          "url": "https://www.dpm.org.cn/lemmas/240633.html"
+        },
+        {
+          "label": "《重编国语辞典修订本》：「宓妃」读音",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=38305&la=0&powerMode=0"
+        },
+        {
+          "label": "《重编国语辞典修订本》：「税驾」读音",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=134591&la=0&powerMode=0"
         }
       ],
       "novelUses": [
@@ -1247,13 +2428,37 @@
         "料得年年肠断处，",
         "明月夜，短松冈。"
       ],
+      "pinyin": {
+        "title": "jiāng chéng zǐ yǐ mǎo zhēng yuè èr shí rì yè jì mèng",
+        "lines": [
+          "shí nián shēng sǐ liǎng máng máng",
+          "bù sī liáng zì nán wàng",
+          "qiān lǐ gū fén wú chù huà qī liáng",
+          "zòng shǐ xiāng féng yīng bù shí",
+          "chén mǎn miàn bìn rú shuāng",
+          "yè lái yōu mèng hū huán xiāng",
+          "xiǎo xuān chuāng zhèng shū zhuāng",
+          "xiāng gù wú yán wéi yǒu lèi qiān háng",
+          "liào dé nián nián cháng duàn chù",
+          "míng yuè yè duǎn sōng gāng"
+        ]
+      },
       "scene": "在书铺背词找苏轼，也有人借首句写故人似乎再难相见。",
+      "background": "熙宁八年（1075）农历正月二十日夜，苏轼在密州任知州，梦见亡妻王弗后写下这首词。苏轼亲写的墓志铭记载，王弗于1065年在京师去世，次年葬在眉州东北的彭山。生死相隔约十年，坟墓又远在故乡，正是词里「十年」与「千里」的来处。",
       "meaning": "苏轼悼念亡妻王弗。上阕写十年生死相隔，即使相逢或已认不出彼此；下阕梦回故乡，看见她在窗前梳妆，两人相望无言。结尾从梦中的轩窗转到月下的松冈，余下的仍是无法排解的思念。",
       "memoryCue": "按「十年相隔、想象重逢、梦见梳妆、相看落泪、月下松冈」记。上阕的「尘满面，鬓如霜」与下阕的「小轩窗，正梳妆」各写一人。",
       "sources": [
         {
           "label": "苏轼《江城子》原文（乙卯正月二十日夜记梦）",
           "url": "https://zh.wikisource.org/zh-hans/江城子_(蘇軾)/乙卯正月二十日夜記夢"
+        },
+        {
+          "label": "苏轼《亡妻王氏墓志铭》",
+          "url": "https://zh.wikisource.org/zh-hans/亡妻王氏墓誌銘"
+        },
+        {
+          "label": "平顶山学院苏轼年谱：熙宁八年在密州记梦作词",
+          "url": "https://fns.pdsu.edu.cn/info/1062/1655.htm"
         }
       ],
       "novelUses": [
